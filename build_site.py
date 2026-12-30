@@ -341,6 +341,8 @@ def render_book_page(b: dict, all_books: list, site: dict) -> str:
   <meta name="twitter:title" content="{esc(b['title'])} ({b['pages']} Pages)">
   <meta name="twitter:description" content="{esc(meta_desc)}">
   <meta name="twitter:image" content="{esc(og_image)}">
+  <link rel="icon" type="image/png" href="../../assets/brand/favicon.png">
+  <link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
   {GOOGLE_FONTS}
   <link rel="stylesheet" href="../../assets/css/style.css">
 </head>
@@ -348,7 +350,7 @@ def render_book_page(b: dict, all_books: list, site: dict) -> str:
   <header class="site-header">
     <div class="container nav-inner">
       <a href="../../index.html" class="brand-logo">
-        <span class="brand-badge"><img src="../../assets/svgs/star.svg" alt=""></span>
+        <span class="brand-badge"><img src="../../assets/brand/logo.webp" alt="inquiry.space logo" width="44" height="44"></span>
         <span>inquiry.space</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -493,7 +495,7 @@ def render_book_page(b: dict, all_books: list, site: dict) -> str:
     <div class="container footer-inner">
       <div>
         <a href="../../index.html" class="brand-logo">
-          <span class="brand-badge"><img src="../../assets/svgs/star.svg" alt=""></span>
+          <span class="brand-badge"><img src="../../assets/brand/logo.webp" alt="inquiry.space logo" width="44" height="44"></span>
           <span>inquiry.space</span>
         </a>
         <p class="footer-copy">Bright, screen-free printable English books for curious kids · Instant PDF checkout via Payhip.</p>
@@ -541,6 +543,8 @@ def render_index_page(manifest: dict) -> str:
   <meta property="og:description" content="Bright, screen-free English printable ebooks for kids ages 3–12. Flip through free 6-page previews and download full high-res PDFs on Payhip ($1–$6).">
   <meta property="og:url" content="{esc(site['siteUrl'])}/">
   <meta property="og:image" content="{esc(site['siteUrl'])}/{esc(books[0]['coverImage'])}">
+  <link rel="icon" type="image/png" href="assets/brand/favicon.png">
+  <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   {GOOGLE_FONTS}
   <link rel="stylesheet" href="assets/css/style.css">
 </head>
@@ -548,7 +552,7 @@ def render_index_page(manifest: dict) -> str:
   <header class="site-header">
     <div class="container nav-inner">
       <a href="index.html" class="brand-logo">
-        <span class="brand-badge"><img src="assets/svgs/star.svg" alt=""></span>
+        <span class="brand-badge"><img src="assets/brand/logo.webp" alt="inquiry.space logo" width="44" height="44"></span>
         <span>inquiry.space</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -638,7 +642,7 @@ def render_index_page(manifest: dict) -> str:
     <div class="container footer-inner">
       <div>
         <a href="index.html" class="brand-logo">
-          <span class="brand-badge"><img src="assets/svgs/star.svg" alt=""></span>
+          <span class="brand-badge"><img src="assets/brand/logo.webp" alt="inquiry.space logo" width="44" height="44"></span>
           <span>inquiry.space</span>
         </a>
         <p class="footer-copy">Written by {esc(site['author'])} · Illustrated by {esc(site['illustrator'])} · Zero ads, 100% kid-safe static storefront.</p>
