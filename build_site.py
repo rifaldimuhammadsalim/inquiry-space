@@ -344,7 +344,7 @@ def render_book_page(b: dict, all_books: list, site: dict) -> str:
   <link rel="icon" type="image/png" href="../../assets/brand/favicon.png">
   <link rel="apple-touch-icon" href="../../assets/brand/apple-touch-icon.png">
   {GOOGLE_FONTS}
-  <link rel="stylesheet" href="../../assets/css/style.css">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=2">
 </head>
 <body>
   <header class="site-header">
@@ -546,7 +546,7 @@ def render_index_page(manifest: dict) -> str:
   <link rel="icon" type="image/png" href="assets/brand/favicon.png">
   <link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
   {GOOGLE_FONTS}
-  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/style.css?v=2">
 </head>
 <body>
   <header class="site-header">
