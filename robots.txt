@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rifaldimuhammadsalim.github.io/inquiry-space/sitemap.xml

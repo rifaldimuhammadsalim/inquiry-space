@@ -1,0 +1,4 @@
+.DS_Store
+tools/render_6pages
+__pycache__/
+*.pyc

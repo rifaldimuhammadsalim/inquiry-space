@@ -1,0 +1,3612 @@
+{
+  "site": {
+    "brand": "inquiry.space",
+    "siteUrl": "https://rifaldimuhammadsalim.github.io/inquiry-space",
+    "defaultPayhipStore": "https://payhip.com/inquiryspace",
+    "tagline": "Bright, Screen-Free Printable English Activity Books, Workbooks & Science Storybooks for Curious Kids",
+    "author": "Irna Tri Putri",
+    "illustrator": "Rifaldi Muhammad Salim"
+  },
+  "categories": [
+    "All",
+    "Scissor Skills",
+    "Math",
+    "Readiness",
+    "Coding & Logic",
+    "Storybooks",
+    "Coloring & Drawing",
+    "Travel & Games"
+  ],
+  "ageBuckets": [
+    {
+      "id": "all",
+      "label": "All Ages"
+    },
+    {
+      "id": "3-6",
+      "label": "Ages 3–6"
+    },
+    {
+      "id": "5-8",
+      "label": "Ages 5–8"
+    },
+    {
+      "id": "6-10",
+      "label": "Ages 6–10"
+    },
+    {
+      "id": "8-12",
+      "label": "Ages 8–12"
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "slug": "scissor-skills-activity-book",
+      "featured": true,
+      "title": "My First Scissor Skills Activity Book",
+      "fullTitle": "My First Scissor Skills: Cut, Paste & Color Activity Book (76 Pages)",
+      "tagline": "Watch little hands gain confidence and fine-motor mastery! Over 36 single-sided cutting, pasting, and coloring activities designed safely for preschoolers.",
+      "category": "Scissor Skills",
+      "tags": [
+        "Scissor Skills"
+      ],
+      "ageRange": "Ages 3–6",
+      "ageBucket": "3-6",
+      "pages": 76,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "2.99",
+      "payhipUrl": "https://payhip.com/b/n4IT0",
+      "animationType": "scissor",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/scissor-skills-activity-book.webp",
+      "previewPages": [
+        "assets/previews/scissor-skills-activity-book/page-1.webp",
+        "assets/previews/scissor-skills-activity-book/page-2.webp",
+        "assets/previews/scissor-skills-activity-book/page-3.webp",
+        "assets/previews/scissor-skills-activity-book/page-4.webp",
+        "assets/previews/scissor-skills-activity-book/page-5.webp",
+        "assets/previews/scissor-skills-activity-book/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "4 Progressive Skill Levels",
+          "text": "From straight snips & gentle waves to zigzags and bold shapes"
+        },
+        {
+          "title": "Cut-and-Paste Scenes & Paper Crowns",
+          "text": "10 playful scene puzzles plus wearable DIY crowns"
+        },
+        {
+          "title": "Safe Single-Sided Layout",
+          "text": "Every cutting sheet has a dedicated backing page for easy home printing"
+        },
+        {
+          "title": "Fine-Motor & School Readiness",
+          "text": "Thick dashed cutting guides built specially for ages 3–6"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/output/scissor-skills-interior-76p-bw.pdf",
+        "previewPdf": "/Users/mac/lemo-opuscar/output/preview-scissor-6p.pdf",
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/scissor-skills-activity-book-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 2,
+      "slug": "k-math-activity-book",
+      "featured": true,
+      "title": "Kindergarten Math Activity Book",
+      "fullTitle": "Kindergarten Math Activity Book — Counting, Addition, Time & Money (108 Pages)",
+      "tagline": "Make kindergarten math click naturally! Kids practice counting to 100, addition, subtraction, telling time, coins, and word problems with joyful visual art.",
+      "category": "Math",
+      "tags": [
+        "Math",
+        "Readiness"
+      ],
+      "ageRange": "Ages 5–7",
+      "ageBucket": "5-8",
+      "pages": 108,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "3.99",
+      "payhipUrl": "https://payhip.com/b/oPx3O",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/k-math-activity-book.webp",
+      "previewPages": [
+        "assets/previews/k-math-activity-book/page-1.webp",
+        "assets/previews/k-math-activity-book/page-2.webp",
+        "assets/previews/k-math-activity-book/page-3.webp",
+        "assets/previews/k-math-activity-book/page-4.webp",
+        "assets/previews/k-math-activity-book/page-5.webp",
+        "assets/previews/k-math-activity-book/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Trace & Count to 100",
+          "text": "Ten-frames, skip counting (2s, 5s, 10s) & number writing practice"
+        },
+        {
+          "title": "Add & Subtract to 20",
+          "text": "Visual pictures, number lines, missing addends & math facts"
+        },
+        {
+          "title": "Telling Time & US Coins",
+          "text": "Friendly clock faces plus pennies, nickels, dimes & quarters"
+        },
+        {
+          "title": "Shapes, Word Problems & Answer Key",
+          "text": "Complete 108-page curriculum with Certificate"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/output/k-math-interior-108p-bw.pdf",
+        "previewPdf": "/Users/mac/lemo-opuscar/output/preview-k-math-6p.pdf",
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/k-math-activity-book-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 3,
+      "slug": "readiness-k-workbook",
+      "featured": true,
+      "title": "Preschool & Kindergarten Readiness",
+      "fullTitle": "The Complete Preschool & Kindergarten Readiness Workbook (160 Pages)",
+      "tagline": "Everything your child needs to walk into Kindergarten smiling, confident, and ready to learn — all in one giant 160-page English printable workbook!",
+      "category": "Readiness",
+      "tags": [
+        "Readiness"
+      ],
+      "ageRange": "Ages 4–6",
+      "ageBucket": "3-6",
+      "pages": 160,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "6.00",
+      "payhipUrl": "https://payhip.com/b/gO1uh",
+      "animationType": "readiness",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/readiness-k-workbook.webp",
+      "previewPages": [
+        "assets/previews/readiness-k-workbook/page-1.webp",
+        "assets/previews/readiness-k-workbook/page-2.webp",
+        "assets/previews/readiness-k-workbook/page-3.webp",
+        "assets/previews/readiness-k-workbook/page-4.webp",
+        "assets/previews/readiness-k-workbook/page-5.webp",
+        "assets/previews/readiness-k-workbook/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Phonics & A–Z Tracing",
+          "text": "Beginning letter sounds, missing vowels & guided handwriting lines"
+        },
+        {
+          "title": "Numbers 1–20 & Visual Math",
+          "text": "Ten-frames, counting, picture addition & subtraction"
+        },
+        {
+          "title": "Logic, Patterns & Mazes",
+          "text": "32 brain-boosting visual puzzles for focus & reasoning"
+        },
+        {
+          "title": "Little Valley Animal Science",
+          "text": "Friendly habitats, weather, plants & verified Answer Key"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/output/readiness-k-interior-160p-bw.pdf",
+        "previewPdf": "/Users/mac/lemo-opuscar/output/preview-readiness-k-6p.pdf",
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/readiness-k-workbook-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 4,
+      "slug": "trace-count-draw-workbook",
+      "featured": false,
+      "title": "My First Trace, Count & Draw Workbook",
+      "fullTitle": "My First Trace, Count & Draw Workbook — Alphabet, Numbers & Drawing (120 Pages)",
+      "tagline": "Build pencil control, early math confidence, and creative drawing joy in one fun-packed 120-page English workbook!",
+      "category": "Readiness",
+      "tags": [
+        "Readiness",
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 4–7",
+      "ageBucket": "5-8",
+      "pages": 120,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/UQwDV",
+      "animationType": "readiness",
+      "accent": "tangerine",
+      "tint": "pastel-butter",
+      "coverImage": "assets/covers/trace-count-draw-workbook.webp",
+      "previewPages": [
+        "assets/previews/trace-count-draw-workbook/page-1.webp",
+        "assets/previews/trace-count-draw-workbook/page-2.webp",
+        "assets/previews/trace-count-draw-workbook/page-3.webp",
+        "assets/previews/trace-count-draw-workbook/page-4.webp",
+        "assets/previews/trace-count-draw-workbook/page-5.webp",
+        "assets/previews/trace-count-draw-workbook/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Step-by-Step How-to-Draw",
+          "text": "Cute animals, vehicles & nature scenes in easy guided steps"
+        },
+        {
+          "title": "A–Z Alphabet & Number Tracing",
+          "text": "Clean primary writing lines for neat handwriting habits"
+        },
+        {
+          "title": "Early Math & Counting Fun",
+          "text": "Visual counting, number sense & playful matching pages"
+        },
+        {
+          "title": "120 Print-Friendly Pages",
+          "text": "Crisp high-contrast black-and-white art ready to print at home"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/trace-count-draw-workbook-kdp/output/workbook-trace-draw-120p-bw.pdf",
+        "previewPdf": "/Users/mac/lemo-opuscar/ebook/trace-count-draw-workbook-kdp/output/preview-trace-draw-6p.pdf",
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/trace-count-draw-workbook-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 5,
+      "slug": "little-valley-physics-workbook",
+      "featured": false,
+      "title": "Little Valley Physics & Logic Workbook",
+      "fullTitle": "The Little Valley Physics & Logic Workbook — 200+ STEM Puzzles (144 Pages)",
+      "tagline": "Turn curious kids into young scientists and strategic thinkers with 200+ screen-free physics challenges, spatial riddles, and two-player logic games!",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 8–12",
+      "ageBucket": "8-12",
+      "pages": 144,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "5.49",
+      "payhipUrl": "https://payhip.com/b/YFDAd",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/little-valley-physics-workbook.webp",
+      "previewPages": [
+        "assets/previews/little-valley-physics-workbook/page-1.webp",
+        "assets/previews/little-valley-physics-workbook/page-2.webp",
+        "assets/previews/little-valley-physics-workbook/page-3.webp",
+        "assets/previews/little-valley-physics-workbook/page-4.webp",
+        "assets/previews/little-valley-physics-workbook/page-5.webp",
+        "assets/previews/little-valley-physics-workbook/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Real-World Everyday Physics",
+          "text": "Explore levers, sound echoes, evaporation, wind & thermal lift"
+        },
+        {
+          "title": "Progressive Brain Challenges",
+          "text": "200+ visual puzzles that grow from warm-up to master level"
+        },
+        {
+          "title": "Two-Player Strategy Games",
+          "text": "Playable tabletop logic games for siblings, classrooms & family night"
+        },
+        {
+          "title": "Complete Answer Key & Certificate",
+          "text": "Self-check solutions plus a printable achievement award"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/little-valley-physics-workbook-kdp/output/workbook-interior-144p-bw.pdf",
+        "previewPdf": "/Users/mac/lemo-opuscar/ebook/little-valley-physics-workbook-kdp/output/preview-sample-8p.pdf",
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/little-valley-physics-workbook-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 6,
+      "slug": "beaver-seesaw-bridge",
+      "featured": false,
+      "title": "The Beaver's Seesaw Bridge",
+      "fullTitle": "The Beaver's Seesaw Bridge — Full-Color Physics Picture Book (24 Pages)",
+      "tagline": "Can a clever young beaver lift a heavy log across the stream? Discover how levers, fulcrums, and smart teamwork turn big problems into simple solutions!",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 24,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.00",
+      "payhipUrl": "https://payhip.com/b/eUjdT",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/beaver-seesaw-bridge.webp",
+      "previewPages": [
+        "assets/previews/beaver-seesaw-bridge/page-1.webp",
+        "assets/previews/beaver-seesaw-bridge/page-2.webp",
+        "assets/previews/beaver-seesaw-bridge/page-3.webp",
+        "assets/previews/beaver-seesaw-bridge/page-4.webp",
+        "assets/previews/beaver-seesaw-bridge/page-5.webp",
+        "assets/previews/beaver-seesaw-bridge/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Gentle Science Storytelling",
+          "text": "Introduces levers, balance & fulcrums naturally through story"
+        },
+        {
+          "title": "Lush Full-Color Illustrations",
+          "text": "24 warm, eye-friendly pages crafted for bedtime & read-alouds"
+        },
+        {
+          "title": "Builds English Vocabulary",
+          "text": "Clear, natural US English phrasing for early & growing readers"
+        },
+        {
+          "title": "Curiosity & Teamwork Lesson",
+          "text": "Encourages kids to observe, experiment & work together"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/beaver-seesaw-bridge-kdp/output/interior-24p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/beaver-seesaw-bridge-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 7,
+      "slug": "echoes-stone-canyon",
+      "featured": false,
+      "title": "Echoes of the Stone Canyon",
+      "fullTitle": "Echoes of the Stone Canyon — Full-Color Science Picture Book (24 Pages)",
+      "tagline": "Why does a voice bounce back across a canyon? Follow a gentle journey through tall stone walls to discover sound waves, echoes, and the power of calm listening.",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 24,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.00",
+      "payhipUrl": "https://payhip.com/b/l9Uyk",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/echoes-stone-canyon.webp",
+      "previewPages": [
+        "assets/previews/echoes-stone-canyon/page-1.webp",
+        "assets/previews/echoes-stone-canyon/page-2.webp",
+        "assets/previews/echoes-stone-canyon/page-3.webp",
+        "assets/previews/echoes-stone-canyon/page-4.webp",
+        "assets/previews/echoes-stone-canyon/page-5.webp",
+        "assets/previews/echoes-stone-canyon/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Sound Waves Made Simple",
+          "text": "Kids intuitively grasp how sound travels and reflects off surfaces"
+        },
+        {
+          "title": "24 Full-Color Illustrated Pages",
+          "text": "Warm, cinematic artwork that captivates young readers"
+        },
+        {
+          "title": "Natural English Read-Aloud",
+          "text": "Rhythmic, gentle sentences ideal for ages 4–10"
+        },
+        {
+          "title": "Mindful Listening Theme",
+          "text": "Teaches patience, observation & curiosity in nature"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/echoes-stone-canyon-kdp/output/interior-24p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/echoes-stone-canyon-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 8,
+      "slug": "elephants-cool-coat",
+      "featured": false,
+      "title": "The Elephant's Cool Coat",
+      "fullTitle": "The Elephant's Cool Coat — Full-Color Physics Picture Book (24 Pages)",
+      "tagline": "How do elephants stay comfortable under the blazing midday sun? Explore evaporative cooling, mud coats, and clever nature physics in this charming picture book!",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 24,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.00",
+      "payhipUrl": "https://payhip.com/b/Vp1ZR",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/elephants-cool-coat.webp",
+      "previewPages": [
+        "assets/previews/elephants-cool-coat/page-1.webp",
+        "assets/previews/elephants-cool-coat/page-2.webp",
+        "assets/previews/elephants-cool-coat/page-3.webp",
+        "assets/previews/elephants-cool-coat/page-4.webp",
+        "assets/previews/elephants-cool-coat/page-5.webp",
+        "assets/previews/elephants-cool-coat/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Real Physics in Nature",
+          "text": "Shows how evaporation & shade cool the body in kid-friendly terms"
+        },
+        {
+          "title": "24 Vibrant Full-Color Pages",
+          "text": "Rich, warm illustrations designed for tablet or home printing"
+        },
+        {
+          "title": "Engaging English Story",
+          "text": "Builds reading fluency and everyday STEM vocabulary"
+        },
+        {
+          "title": "Heartwarming Animal Tale",
+          "text": "Perfect for bedtime reading, homeschool & science corners"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/elephants-cool-coat-kdp/output/interior-24p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/elephants-cool-coat-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 9,
+      "slug": "fox-cloud-jar",
+      "featured": false,
+      "title": "The Fox Who Kept a Cloud Jar",
+      "fullTitle": "The Fox Who Kept a Cloud Jar — Full-Color Water Cycle Picture Book (24 Pages)",
+      "tagline": "What happens when a curious little fox tries to catch a drifting cloud in a glass jar? A magical, scientifically grounded story about vapor, droplets, and the water cycle!",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 24,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.00",
+      "payhipUrl": "https://payhip.com/b/4Um90",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/fox-cloud-jar.webp",
+      "previewPages": [
+        "assets/previews/fox-cloud-jar/page-1.webp",
+        "assets/previews/fox-cloud-jar/page-2.webp",
+        "assets/previews/fox-cloud-jar/page-3.webp",
+        "assets/previews/fox-cloud-jar/page-4.webp",
+        "assets/previews/fox-cloud-jar/page-5.webp",
+        "assets/previews/fox-cloud-jar/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Water Cycle Made Magical",
+          "text": "Explains evaporation, condensation & cloud formation gently"
+        },
+        {
+          "title": "24 Full-Color Storybook Pages",
+          "text": "Stunning illustrated spreads kids want to read again and again"
+        },
+        {
+          "title": "Rich English Storytelling",
+          "text": "Ideal for read-aloud bonding and independent young readers"
+        },
+        {
+          "title": "Sparks Wonder & Science Talk",
+          "text": "Great conversation starter about rain, mist & sky"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/fox-cloud-jar-kdp/output/interior-24p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/fox-cloud-jar-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 10,
+      "slug": "hollow-willow-rainwater",
+      "featured": false,
+      "title": "The Hollow Willow & Rainwater Path",
+      "fullTitle": "The Hollow Willow & The Rainwater Path — Science Picture Book (24 Pages)",
+      "tagline": "When storm clouds gather over the valley, where does all the rainwater go? Discover how tree roots, soil, and natural paths protect forest friends during a downpour.",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 24,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.00",
+      "payhipUrl": "https://payhip.com/b/d0mx6",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/hollow-willow-rainwater.webp",
+      "previewPages": [
+        "assets/previews/hollow-willow-rainwater/page-1.webp",
+        "assets/previews/hollow-willow-rainwater/page-2.webp",
+        "assets/previews/hollow-willow-rainwater/page-3.webp",
+        "assets/previews/hollow-willow-rainwater/page-4.webp",
+        "assets/previews/hollow-willow-rainwater/page-5.webp",
+        "assets/previews/hollow-willow-rainwater/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Earth Science Through Story",
+          "text": "Teaches water absorption, tree roots & shelter naturally"
+        },
+        {
+          "title": "24 Full-Color Illustrated Pages",
+          "text": "Cozy, atmospheric artwork that feels calm and inviting"
+        },
+        {
+          "title": "Clear English Language",
+          "text": "Wonderful for building English comprehension & nature vocabulary"
+        },
+        {
+          "title": "Comforting Bedtime Tone",
+          "text": "Turns rainy-day wonder into a reassuring family favorite"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/hollow-willow-rainwater-kdp/output/interior-24p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/hollow-willow-rainwater-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 11,
+      "slug": "little-valley-tales-book1",
+      "featured": false,
+      "title": "The Valley of Shared Seeds",
+      "fullTitle": "The Valley of Shared Seeds — Little Valley Isometric Fable (38 Pages)",
+      "tagline": "A richly detailed 38-page isometric fable about trust, fair sharing, and checking twice — complete with visual map clues, interactive story moments, and a reader certificate!",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/GqQrY",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/little-valley-tales-book1.webp",
+      "previewPages": [
+        "assets/previews/little-valley-tales-book1/page-1.webp",
+        "assets/previews/little-valley-tales-book1/page-2.webp",
+        "assets/previews/little-valley-tales-book1/page-3.webp",
+        "assets/previews/little-valley-tales-book1/page-4.webp",
+        "assets/previews/little-valley-tales-book1/page-5.webp",
+        "assets/previews/little-valley-tales-book1/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "38 Full-Color Isometric Pages",
+          "text": "Unique architectural animal-village art packed with visual details"
+        },
+        {
+          "title": "Character & Life Lessons",
+          "text": "Teaches fairness, honesty, careful double-checking & teamwork"
+        },
+        {
+          "title": "Interactive Story & Bonus Pages",
+          "text": "Includes story maps, reflection prompts & completion certificate"
+        },
+        {
+          "title": "100% English Fable Edition",
+          "text": "Ideal for emerging independent readers & family storytime"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/little-valley-tales-book1-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/little-valley-tales-book1-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 12,
+      "slug": "little-valley-tales-book3",
+      "featured": false,
+      "title": "The Quiet Hive Timetable",
+      "fullTitle": "The Quiet Hive Timetable — Little Valley Isometric Fable (38 Pages)",
+      "tagline": "When the busiest hive in Little Valley loses its peaceful rhythm, young readers discover how kind routines, mutual respect, and quiet rest bring everyone back in harmony!",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/BKq2T",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/little-valley-tales-book3.webp",
+      "previewPages": [
+        "assets/previews/little-valley-tales-book3/page-1.webp",
+        "assets/previews/little-valley-tales-book3/page-2.webp",
+        "assets/previews/little-valley-tales-book3/page-3.webp",
+        "assets/previews/little-valley-tales-book3/page-4.webp",
+        "assets/previews/little-valley-tales-book3/page-5.webp",
+        "assets/previews/little-valley-tales-book3/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "38 Full-Color Isometric Pages",
+          "text": "Gorgeous detailed hive & meadow spreads kids love exploring"
+        },
+        {
+          "title": "Healthy Habits & Routine Theme",
+          "text": "Encourages balanced schedules, respect & restful downtime"
+        },
+        {
+          "title": "Bonus Interactive Extras",
+          "text": "Visual timetable map, story reflection activities & reader certificate"
+        },
+        {
+          "title": "Engaging English Vocabulary",
+          "text": "Crafted for read-alouds and confident early readers ages 4–10"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/little-valley-tales-book3-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/little-valley-tales-book3-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 13,
+      "slug": "little-valley-tales-picture-book1",
+      "featured": false,
+      "title": "Father Duck's Reed Shield",
+      "fullTitle": "Father Duck's Reed Shield — Little Valley Picture Book (24 Pages)",
+      "tagline": "A tender, unforgettable bedtime tale about a brave father duck weaving a shield of reeds to keep his ducklings safe — celebrating courage, family love, and calm hearts.",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 24,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.00",
+      "payhipUrl": "https://payhip.com/b/6X3SC",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/little-valley-tales-picture-book1.webp",
+      "previewPages": [
+        "assets/previews/little-valley-tales-picture-book1/page-1.webp",
+        "assets/previews/little-valley-tales-picture-book1/page-2.webp",
+        "assets/previews/little-valley-tales-picture-book1/page-3.webp",
+        "assets/previews/little-valley-tales-picture-book1/page-4.webp",
+        "assets/previews/little-valley-tales-picture-book1/page-5.webp",
+        "assets/previews/little-valley-tales-picture-book1/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Heartwarming Family Story",
+          "text": "Celebrates protection, reassurance, and calm courage under pressure"
+        },
+        {
+          "title": "24 Full-Color Illustrated Pages",
+          "text": "Soft, storybook-quality artwork kids fall in love with"
+        },
+        {
+          "title": "Gentle Read-Aloud English",
+          "text": "Smooth, comforting phrasing ideal for bedtime & classrooms"
+        },
+        {
+          "title": "Little Valley Tales World",
+          "text": "Part of the beloved animal storybook collection for ages 4–10"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/little-valley-tales-picture-book1-kdp/output/interior-24p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/little-valley-tales-picture-book1-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 14,
+      "slug": "little-valley-tales-science-pb1",
+      "featured": false,
+      "title": "The Reed Shield & The Evening Wind",
+      "fullTitle": "The Reed Shield & The Evening Wind — Science Picture Book (24 Pages)",
+      "tagline": "How can slender riverside reeds bend without breaking and block a gusty evening wind? A gentle science picture book blending wind mechanics with calm protection.",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 24,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.00",
+      "payhipUrl": "https://payhip.com/b/1EF0G",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/little-valley-tales-science-pb1.webp",
+      "previewPages": [
+        "assets/previews/little-valley-tales-science-pb1/page-1.webp",
+        "assets/previews/little-valley-tales-science-pb1/page-2.webp",
+        "assets/previews/little-valley-tales-science-pb1/page-3.webp",
+        "assets/previews/little-valley-tales-science-pb1/page-4.webp",
+        "assets/previews/little-valley-tales-science-pb1/page-5.webp",
+        "assets/previews/little-valley-tales-science-pb1/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Wind & Flexibility Science",
+          "text": "Shows how natural windbreaks slow gusts and shelter wildlife"
+        },
+        {
+          "title": "24 Full-Color Illustrated Pages",
+          "text": "Rich visual storytelling crafted for young nature lovers"
+        },
+        {
+          "title": "English Reading & STEM Growth",
+          "text": "Builds comprehension and curiosity simultaneously"
+        },
+        {
+          "title": "Soothing Story Rhythm",
+          "text": "Wonderful for evening reading, homeschooling & classroom circles"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/little-valley-tales-science-pb1-kdp/output/interior-24p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/little-valley-tales-science-pb1-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 15,
+      "slug": "morning-dew-stones",
+      "featured": false,
+      "title": "Morning Dew on the Mossy Stones",
+      "fullTitle": "Morning Dew on the Mossy Stones — Science Picture Book (24 Pages)",
+      "tagline": "Where do tiny sparkling water droplets come from before sunrise? A serene, full-color picture book exploring morning condensation, traction, and quiet patience.",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 24,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.00",
+      "payhipUrl": "https://payhip.com/b/sPRkj",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/morning-dew-stones.webp",
+      "previewPages": [
+        "assets/previews/morning-dew-stones/page-1.webp",
+        "assets/previews/morning-dew-stones/page-2.webp",
+        "assets/previews/morning-dew-stones/page-3.webp",
+        "assets/previews/morning-dew-stones/page-4.webp",
+        "assets/previews/morning-dew-stones/page-5.webp",
+        "assets/previews/morning-dew-stones/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Everyday Science Discovery",
+          "text": "Explains morning dew & condensation in clear, child-friendly words"
+        },
+        {
+          "title": "24 Full-Color Art Pages",
+          "text": "Soft, calming illustrations built for relaxed reading time"
+        },
+        {
+          "title": "Natural English Vocabulary",
+          "text": "Enriches descriptive language and early science literacy"
+        },
+        {
+          "title": "Emotional Intelligence Lesson",
+          "text": "Celebrates slow observation, careful steps & patience"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/morning-dew-stones-kdp/output/interior-24p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/morning-dew-stones-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 16,
+      "slug": "tigers-rising-breeze",
+      "featured": false,
+      "title": "The Tiger's Rising Breeze",
+      "fullTitle": "The Tiger's Rising Breeze — Full-Color Physics Picture Book (24 Pages)",
+      "tagline": "Feel the warm valley air lift gently toward the sky! Follow a curious tiger discovering thermal updrafts, rising breezes, and how sunlight shapes the wind.",
+      "category": "Storybooks",
+      "tags": [
+        "Storybooks"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 24,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.00",
+      "payhipUrl": "https://payhip.com/b/SMZWz",
+      "animationType": "story",
+      "accent": "mint",
+      "tint": "pastel-mint",
+      "coverImage": "assets/covers/tigers-rising-breeze.webp",
+      "previewPages": [
+        "assets/previews/tigers-rising-breeze/page-1.webp",
+        "assets/previews/tigers-rising-breeze/page-2.webp",
+        "assets/previews/tigers-rising-breeze/page-3.webp",
+        "assets/previews/tigers-rising-breeze/page-4.webp",
+        "assets/previews/tigers-rising-breeze/page-5.webp",
+        "assets/previews/tigers-rising-breeze/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Air & Weather Physics",
+          "text": "Makes warm air rising & valley breezes easy for kids to picture"
+        },
+        {
+          "title": "24 Full-Color Illustrated Pages",
+          "text": "Crisp, golden-hour artwork ready for screen or print"
+        },
+        {
+          "title": "100% English Picture Book",
+          "text": "Engaging narrative for read-alouds & growing readers ages 4–10"
+        },
+        {
+          "title": "STEM + Nature Appreciation",
+          "text": "Connects outdoor curiosity with real scientific ideas"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/cerita/tigers-rising-breeze-kdp/output/interior-24p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/tigers-rising-breeze-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 17,
+      "slug": "screen-free-coding-book1",
+      "featured": false,
+      "title": "Screen-Free Coding: Mazes & Loops",
+      "fullTitle": "Screen-Free Coding Book 1: Mazes, Loops & Bug Hunts (38 Pages, Full Color)",
+      "tagline": "Teach real programming logic without a single minute of screen time! Kids master sequences, repeat loops, and bug-hunting through colorful hands-on puzzle missions.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/j3PnU",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-book1.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-book1/page-1.webp",
+        "assets/previews/screen-free-coding-book1/page-2.webp",
+        "assets/previews/screen-free-coding-book1/page-3.webp",
+        "assets/previews/screen-free-coding-book1/page-4.webp",
+        "assets/previews/screen-free-coding-book1/page-5.webp",
+        "assets/previews/screen-free-coding-book1/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "38 Active Full-Color Pages",
+          "text": "Zero blank filler — every spread is an engaging coding mission"
+        },
+        {
+          "title": "Two Skill Tracks Inside",
+          "text": "Track A (Ages 4–6 step basics) & Track B (Ages 7–10 loops & logic)"
+        },
+        {
+          "title": "Core CS Foundations",
+          "text": "Step-by-step algorithms, repeat blocks, bug hunts & blueprint grids"
+        },
+        {
+          "title": "Printable Certificate Included",
+          "text": "Celebrate your young coder's achievement at the end!"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 1/screen-free-coding-book1-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-book1-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 18,
+      "slug": "screen-free-coding-book2",
+      "featured": false,
+      "title": "If/Then Logic Coding Adventures",
+      "fullTitle": "Screen-Free Coding Book 2: If/Then Logic Adventures (38 Pages, Full Color)",
+      "tagline": "IF the bridge is closed, THEN take the tunnel! Kids learn conditional thinking, decision trees, and smart detour rules through colorful unplugged coding puzzles.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/LKCef",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-book2.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-book2/page-1.webp",
+        "assets/previews/screen-free-coding-book2/page-2.webp",
+        "assets/previews/screen-free-coding-book2/page-3.webp",
+        "assets/previews/screen-free-coding-book2/page-4.webp",
+        "assets/previews/screen-free-coding-book2/page-5.webp",
+        "assets/previews/screen-free-coding-book2/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "IF/THEN Conditional Mastery",
+          "text": "Fun decision trees, branching paths & condition audits"
+        },
+        {
+          "title": "38 Vibrant Full-Color Pages",
+          "text": "Eye-friendly visual layout designed for focus and excitement"
+        },
+        {
+          "title": "Dual-Age Tracks (Ages 4–10)",
+          "text": "Accessible for beginners while challenging older young thinkers"
+        },
+        {
+          "title": "Screen-Free STEM Power",
+          "text": "Builds analytical confidence before kids ever touch a keyboard"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 1/screen-free-coding-book2-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-book2-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 19,
+      "slug": "screen-free-coding-book3",
+      "featured": false,
+      "title": "Code-the-Grid Coordinates & Paths",
+      "fullTitle": "Screen-Free Coding Book 3: Code-the-Grid Coordinates & Algorithms (38 Pages)",
+      "tagline": "Navigate maps, hit every checkpoint, and decode grid algorithms! A colorful 38-page unplugged coding workbook that builds spatial reasoning and coordinate fluency.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/EGiTU",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-book3.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-book3/page-1.webp",
+        "assets/previews/screen-free-coding-book3/page-2.webp",
+        "assets/previews/screen-free-coding-book3/page-3.webp",
+        "assets/previews/screen-free-coding-book3/page-4.webp",
+        "assets/previews/screen-free-coding-book3/page-5.webp",
+        "assets/previews/screen-free-coding-book3/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Coordinates & Map Grids",
+          "text": "Row-column navigation, checkpoint routes & directional coding"
+        },
+        {
+          "title": "Pattern Algorithm Labs",
+          "text": "Spot repeating sequences and design your own grid blueprints"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Crisp vector diagrams with zero clutter and clear instructions"
+        },
+        {
+          "title": "Ages 4–10 Dual Tracks",
+          "text": "Grows with your child from early directions to multi-step routes"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 1/screen-free-coding-book3-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-book3-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 20,
+      "slug": "screen-free-coding-book4",
+      "featured": false,
+      "title": "Bug Hunters Debugging Workbook",
+      "fullTitle": "Screen-Free Coding Book 4: Bug Hunters Debugging Workbook (38 Pages)",
+      "tagline": "Uh-oh — a sneaky bug broke the robot's path! Kids become junior code detectives, spotting sequencing mistakes, fixing tile swaps, and auditing broken programs.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/8oumH",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-book4.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-book4/page-1.webp",
+        "assets/previews/screen-free-coding-book4/page-2.webp",
+        "assets/previews/screen-free-coding-book4/page-3.webp",
+        "assets/previews/screen-free-coding-book4/page-4.webp",
+        "assets/previews/screen-free-coding-book4/page-5.webp",
+        "assets/previews/screen-free-coding-book4/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Hands-On Debugging Skills",
+          "text": "3-clue bug hunts, sequence audits & fix-it logic labs"
+        },
+        {
+          "title": "Resilient Problem-Solving",
+          "text": "Teaches kids that spotting & fixing mistakes is a superpower"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Bright, intuitive puzzle boards ready to print or use on tablet"
+        },
+        {
+          "title": "Dual-Track Design (Ages 4–10)",
+          "text": "Includes guided challenges, bonus labs & completion award"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 1/screen-free-coding-book4-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-book4-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 21,
+      "slug": "screen-free-coding-book5",
+      "featured": false,
+      "title": "Binary & Secret Codes Lab",
+      "fullTitle": "Screen-Free Coding Book 5: Binary & Secret Codes Lab (38 Pages, Full Color)",
+      "tagline": "Crack secret messages and discover how computers speak in 0s and 1s! A thrilling 38-page unplugged decoder lab packed with binary patterns, symbol keys, and cipher puzzles.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/YRf5U",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-book5.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-book5/page-1.webp",
+        "assets/previews/screen-free-coding-book5/page-2.webp",
+        "assets/previews/screen-free-coding-book5/page-3.webp",
+        "assets/previews/screen-free-coding-book5/page-4.webp",
+        "assets/previews/screen-free-coding-book5/page-5.webp",
+        "assets/previews/screen-free-coding-book5/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Kid-Friendly Binary Thinking",
+          "text": "2-state ON/OFF patterns, symbol keys & visual decoder grids"
+        },
+        {
+          "title": "Secret Cipher Missions",
+          "text": "Kids decode hidden messages and invent their own secret codes"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Playful visual cryptography with zero screen fatigue"
+        },
+        {
+          "title": "Series 1 Finale + Certificate",
+          "text": "Wraps up Screen-Free Coding Series 1 with a Master Coder award"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 1/screen-free-coding-book5-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-book5-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 22,
+      "slug": "screen-free-coding-s2-book1",
+      "featured": false,
+      "title": "Block Coding Blueprints & Flows",
+      "fullTitle": "Coding Series 2 · Book 1: Block Coding Blueprints & Story Flows (38 Pages)",
+      "tagline": "Bridge the gap to Scratch & visual programming — completely off-screen! Kids connect event triggers, repeat stacks, and interactive story flows on colorful blueprint pages.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/j7YxE",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s2-book1.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s2-book1/page-1.webp",
+        "assets/previews/screen-free-coding-s2-book1/page-2.webp",
+        "assets/previews/screen-free-coding-s2-book1/page-3.webp",
+        "assets/previews/screen-free-coding-s2-book1/page-4.webp",
+        "assets/previews/screen-free-coding-s2-book1/page-5.webp",
+        "assets/previews/screen-free-coding-s2-book1/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Visual Block Coding Concepts",
+          "text": "Event triggers, repeat stacks, scene audits & flow blueprints"
+        },
+        {
+          "title": "Prepares Kids for Scratch",
+          "text": "Builds mental models of block coding without screen distractions"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Crisp, colorful diagrams with crystal-clear English prompts"
+        },
+        {
+          "title": "Dual-Level Fun (Ages 4–10)",
+          "text": "Includes creative design pages & printable Coder Certificate"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 2/screen-free-coding-s2-book1-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s2-book1-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 23,
+      "slug": "screen-free-coding-s2-book2",
+      "featured": false,
+      "title": "25 Visual Game Mechanics Workbook",
+      "fullTitle": "Coding Series 2 · Book 2: 25 Visual Game Mechanics Workbook (38 Pages)",
+      "tagline": "Does your child love video games? Let them design the rules behind the fun! Kids plan levels, scoring systems, power-ups, and collision checks like real game designers.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/40m9v",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s2-book2.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s2-book2/page-1.webp",
+        "assets/previews/screen-free-coding-s2-book2/page-2.webp",
+        "assets/previews/screen-free-coding-s2-book2/page-3.webp",
+        "assets/previews/screen-free-coding-s2-book2/page-4.webp",
+        "assets/previews/screen-free-coding-s2-book2/page-5.webp",
+        "assets/previews/screen-free-coding-s2-book2/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "25 Real Game Mechanics",
+          "text": "Level ramps, point rules, collision checks & arena blueprints"
+        },
+        {
+          "title": "Turn Game Fans into Creators",
+          "text": "Shifts kids from passive players to thoughtful system designers"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Visual mechanics cards, rule audits & build-your-own game grids"
+        },
+        {
+          "title": "100% Screen-Free English PDF",
+          "text": "Perfect for rainy afternoons, homeschool & STEM clubs"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 2/screen-free-coding-s2-book2-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s2-book2-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 24,
+      "slug": "screen-free-coding-s2-book3",
+      "featured": false,
+      "title": "Sprite & Stage Design Workbook",
+      "fullTitle": "Coding Series 2 · Book 3: Sprite & Stage Design Workbook (38 Pages)",
+      "tagline": "Bring characters and game worlds to life on paper! Kids design sprites, character states, layered backgrounds, and interactive trigger zones in this creative coding workbook.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/XlY7i",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s2-book3.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s2-book3/page-1.webp",
+        "assets/previews/screen-free-coding-s2-book3/page-2.webp",
+        "assets/previews/screen-free-coding-s2-book3/page-3.webp",
+        "assets/previews/screen-free-coding-s2-book3/page-4.webp",
+        "assets/previews/screen-free-coding-s2-book3/page-5.webp",
+        "assets/previews/screen-free-coding-s2-book3/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Game Art Meets Coding Logic",
+          "text": "Scene layers, character states, trigger zones & stage plans"
+        },
+        {
+          "title": "Creative Storytelling + STEM",
+          "text": "Combines drawing imagination with structured game architecture"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Guided blueprint templates plus open creative stage canvases"
+        },
+        {
+          "title": "Ages 4–10 Dual Tracks",
+          "text": "Fun for young artists and aspiring young game developers alike"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 2/screen-free-coding-s2-book3-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s2-book3-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 25,
+      "slug": "screen-free-coding-s2-book4",
+      "featured": false,
+      "title": "Flowcharts & Logic Trees Workbook",
+      "fullTitle": "Coding Series 2 · Book 4: Flowcharts & Logic Trees Workbook (38 Pages)",
+      "tagline": "How do smart programs make choices step by step? Kids trace start-to-goal flowcharts, navigate YES/NO branches, and audit logic trees in 38 colorful puzzle pages.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/67vI1",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s2-book4.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s2-book4/page-1.webp",
+        "assets/previews/screen-free-coding-s2-book4/page-2.webp",
+        "assets/previews/screen-free-coding-s2-book4/page-3.webp",
+        "assets/previews/screen-free-coding-s2-book4/page-4.webp",
+        "assets/previews/screen-free-coding-s2-book4/page-5.webp",
+        "assets/previews/screen-free-coding-s2-book4/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Flowchart Fluency",
+          "text": "Start-to-goal charts, YES/NO decision diamonds & logic tree audits"
+        },
+        {
+          "title": "Clear Structured Thinking",
+          "text": "Sharpens reading comprehension, cause-and-effect & planning"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Clean visual pathways designed for instant kid understanding"
+        },
+        {
+          "title": "Zero Screens Needed",
+          "text": "Printable English workbook with creative build-your-own tree pages"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 2/screen-free-coding-s2-book4-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s2-book4-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 26,
+      "slug": "screen-free-coding-s2-book5",
+      "featured": false,
+      "title": "Mini Arcade Planners & Playtesting",
+      "fullTitle": "Coding Series 2 · Book 5: Mini Arcade Planners & Playtesting (38 Pages)",
+      "tagline": "Plan the quest, set the timer, and run a playtest! Kids design complete mini-arcade worlds — from win rules and difficulty pacing to bug-fixing their own game ideas.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/uHfa5",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s2-book5.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s2-book5/page-1.webp",
+        "assets/previews/screen-free-coding-s2-book5/page-2.webp",
+        "assets/previews/screen-free-coding-s2-book5/page-3.webp",
+        "assets/previews/screen-free-coding-s2-book5/page-4.webp",
+        "assets/previews/screen-free-coding-s2-book5/page-5.webp",
+        "assets/previews/screen-free-coding-s2-book5/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Complete Mini-Game Design",
+          "text": "Quest maps, win conditions, timer pacing & playtest checklists"
+        },
+        {
+          "title": "Real Engineering Mindset",
+          "text": "Teaches testing, iterating & refining rules like a game studio"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Action-packed arcade blueprints and printable award certificate"
+        },
+        {
+          "title": "Screen-Free Creativity",
+          "text": "Hours of focused STEM fun in clear, kid-friendly English"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 2/screen-free-coding-s2-book5-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s2-book5-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 27,
+      "slug": "screen-free-coding-s3-book1",
+      "featured": false,
+      "title": "Sort It, Graph It, Solve It!",
+      "fullTitle": "Coding Series 3 · Book 1: Sort It, Graph It, Solve It! (38 Pages, Full Color)",
+      "tagline": "Welcome to Data Detective headquarters! Kids sort clues into bins, build tally charts, read colorful bar graphs, and solve visual data mysteries — 100% screen-free.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/UBqCZ",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s3-book1.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s3-book1/page-1.webp",
+        "assets/previews/screen-free-coding-s3-book1/page-2.webp",
+        "assets/previews/screen-free-coding-s3-book1/page-3.webp",
+        "assets/previews/screen-free-coding-s3-book1/page-4.webp",
+        "assets/previews/screen-free-coding-s3-book1/page-5.webp",
+        "assets/previews/screen-free-coding-s3-book1/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Early Data Literacy",
+          "text": "Sorting bins, tally charts, picture bar graphs & visual comparisons"
+        },
+        {
+          "title": "Logic Meets Real Math",
+          "text": "Connects coding classification skills with everyday numeracy"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Playful detective theme with crisp, inviting visual charts"
+        },
+        {
+          "title": "Ages 4–10 Dual Tracks",
+          "text": "Includes guided missions, chart-builder labs & printable certificate"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 3/screen-free-coding-s3-book1-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s3-book1-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 28,
+      "slug": "screen-free-coding-s3-book2",
+      "featured": false,
+      "title": "Filter It, Ring It, Crack It!",
+      "fullTitle": "Coding Series 3 · Book 2: Filter It, Ring It, Crack It! (38 Pages, Full Color)",
+      "tagline": "Master Venn diagrams and multi-rule filters like a junior computer scientist! Kids group clues, test overlapping rules, and crack visual sorting mysteries.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/uT0iD",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s3-book2.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s3-book2/page-1.webp",
+        "assets/previews/screen-free-coding-s3-book2/page-2.webp",
+        "assets/previews/screen-free-coding-s3-book2/page-3.webp",
+        "assets/previews/screen-free-coding-s3-book2/page-4.webp",
+        "assets/previews/screen-free-coding-s3-book2/page-5.webp",
+        "assets/previews/screen-free-coding-s3-book2/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Venn Loops & Rule Filtering",
+          "text": "Visual AND/OR/NOT logic using colorful overlapping rings"
+        },
+        {
+          "title": "Sharpens Critical Thinking",
+          "text": "Kids check attributes, eliminate mismatches & verify rules"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Zero filler — every page builds real analytical reasoning"
+        },
+        {
+          "title": "Fun English STEM Workbook",
+          "text": "Print at home for homeschool, classroom or weekend brain play"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 3/screen-free-coding-s3-book2-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s3-book2-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 29,
+      "slug": "screen-free-coding-s3-book3",
+      "featured": false,
+      "title": "Clue It, Grid It, Crack the Case!",
+      "fullTitle": "Coding Series 3 · Book 3: Clue It, Grid It, Crack the Case! (38 Pages)",
+      "tagline": "Put on your detective hat! Kids read bite-sized English clues, mark logic grids with checks and X's, and deduce the one true answer in every thrilling mini-mystery.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/rluMn",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s3-book3.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s3-book3/page-1.webp",
+        "assets/previews/screen-free-coding-s3-book3/page-2.webp",
+        "assets/previews/screen-free-coding-s3-book3/page-3.webp",
+        "assets/previews/screen-free-coding-s3-book3/page-4.webp",
+        "assets/previews/screen-free-coding-s3-book3/page-5.webp",
+        "assets/previews/screen-free-coding-s3-book3/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Kid-Friendly Logic Grids",
+          "text": "Step-by-step deduction tables that make reasoning feel like a game"
+        },
+        {
+          "title": "Boosts Reading & Deduction",
+          "text": "Kids practice careful English clue-reading and elimination"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Progressive detective cases + create-your-own case builder"
+        },
+        {
+          "title": "Screen-Free Brain Booster",
+          "text": "Great for ages 4–10, travel, classrooms & quiet afternoons"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 3/screen-free-coding-s3-book3-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s3-book3-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 30,
+      "slug": "screen-free-coding-s3-book4",
+      "featured": false,
+      "title": "Line It Up, Rank It, Crack the Pattern!",
+      "fullTitle": "Coding Series 3 · Book 4: Line It Up, Rank It, Crack the Pattern! (38 Pages)",
+      "tagline": "Who finished first, what comes next, and which rule broke the order? Kids master ranking puzzles, pattern rules, and sequence auditing in 38 vibrant pages!",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/9jnME",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s3-book4.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s3-book4/page-1.webp",
+        "assets/previews/screen-free-coding-s3-book4/page-2.webp",
+        "assets/previews/screen-free-coding-s3-book4/page-3.webp",
+        "assets/previews/screen-free-coding-s3-book4/page-4.webp",
+        "assets/previews/screen-free-coding-s3-book4/page-5.webp",
+        "assets/previews/screen-free-coding-s3-book4/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Ordering & Ranking Logic",
+          "text": "Pattern rules, position clues, order audits & rank builders"
+        },
+        {
+          "title": "Algorithmic Thinking",
+          "text": "Builds foundations of sorting algorithms and mathematical sequences"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "Crisp, engaging artwork that keeps curious kids absorbed"
+        },
+        {
+          "title": "100% English Printable PDF",
+          "text": "Ready for instant download, printing, or tablet annotation"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 3/screen-free-coding-s3-book4-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s3-book4-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 31,
+      "slug": "screen-free-coding-s3-book5",
+      "featured": false,
+      "title": "Case Closed! Mini Data Lab",
+      "fullTitle": "Coding Series 3 · Book 5: Case Closed! Mini Data Lab & Mysteries (38 Pages)",
+      "tagline": "The grand finale of Data & Logic Series 3! Kids combine charts, Venn filters, logic grids, and sequences to solve full mini-mystery cases and earn their Master Detective badge!",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 4–10",
+      "ageBucket": "6-10",
+      "pages": 38,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "1.99",
+      "payhipUrl": "https://payhip.com/b/RxNQW",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/screen-free-coding-s3-book5.webp",
+      "previewPages": [
+        "assets/previews/screen-free-coding-s3-book5/page-1.webp",
+        "assets/previews/screen-free-coding-s3-book5/page-2.webp",
+        "assets/previews/screen-free-coding-s3-book5/page-3.webp",
+        "assets/previews/screen-free-coding-s3-book5/page-4.webp",
+        "assets/previews/screen-free-coding-s3-book5/page-5.webp",
+        "assets/previews/screen-free-coding-s3-book5/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "All-in-One Mystery Data Lab",
+          "text": "Combines graphs, rules, grids & deduction in exciting cases"
+        },
+        {
+          "title": "Case Audits & Lab Builders",
+          "text": "Kids investigate evidence AND invent mysteries for friends"
+        },
+        {
+          "title": "38 Full-Color Active Pages",
+          "text": "High-energy visuals plus a printable Master Detective Certificate"
+        },
+        {
+          "title": "Screen-Free English STEM Fun",
+          "text": "Builds deep confidence in logic, reading & problem-solving"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/coding 3/screen-free-coding-s3-book5-kdp/output/interior-38p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/screen-free-coding-s3-book5-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 32,
+      "slug": "pattern-math-book1-color-shape-sequences",
+      "featured": false,
+      "title": "Pattern Math 1: Color & Shape Sequences",
+      "fullTitle": "Pattern Math Book 1 of 9: Color & Shape Sequences (120 Pages, Full Color)",
+      "tagline": "Build rock-solid early algebra thinking through vibrant visual sequences! 120 full-color pages of repeating patterns, spot-the-break puzzles, and create-your-own grids.",
+      "category": "Math",
+      "tags": [
+        "Math"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/A1C93",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/pattern-math-book1-color-shape-sequences.webp",
+      "previewPages": [
+        "assets/previews/pattern-math-book1-color-shape-sequences/page-1.webp",
+        "assets/previews/pattern-math-book1-color-shape-sequences/page-2.webp",
+        "assets/previews/pattern-math-book1-color-shape-sequences/page-3.webp",
+        "assets/previews/pattern-math-book1-color-shape-sequences/page-4.webp",
+        "assets/previews/pattern-math-book1-color-shape-sequences/page-5.webp",
+        "assets/previews/pattern-math-book1-color-shape-sequences/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "120 Full-Color Visual Pages",
+          "text": "Repeating color & shape patterns that train mathematical eyes"
+        },
+        {
+          "title": "4 Engaging Activity Modes",
+          "text": "Complete the sequence, spot-the-break, label rules & build grids"
+        },
+        {
+          "title": "Early Algebraic Foundations",
+          "text": "Helps kids recognize AB, AAB, ABC & multi-attribute rules"
+        },
+        {
+          "title": "Instant Printable English PDF",
+          "text": "Crisp vector graphics ready for home printing or tablets"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/matematika/pattern-math-book1-color-shape-sequences-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/pattern-math-book1-color-shape-sequences-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 33,
+      "slug": "pattern-math-book2-symmetry-reflection-grids",
+      "featured": false,
+      "title": "Pattern Math 2: Symmetry & Reflection",
+      "fullTitle": "Pattern Math Book 2 of 9: Symmetry & Reflection Grids (120 Pages, Full Color)",
+      "tagline": "Flip, mirror, and balance shapes across vertical, horizontal, and diagonal axes! 120 full-color pages that build geometry intuition and sharp spatial reasoning.",
+      "category": "Math",
+      "tags": [
+        "Math"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/kI51w",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/pattern-math-book2-symmetry-reflection-grids.webp",
+      "previewPages": [
+        "assets/previews/pattern-math-book2-symmetry-reflection-grids/page-1.webp",
+        "assets/previews/pattern-math-book2-symmetry-reflection-grids/page-2.webp",
+        "assets/previews/pattern-math-book2-symmetry-reflection-grids/page-3.webp",
+        "assets/previews/pattern-math-book2-symmetry-reflection-grids/page-4.webp",
+        "assets/previews/pattern-math-book2-symmetry-reflection-grids/page-5.webp",
+        "assets/previews/pattern-math-book2-symmetry-reflection-grids/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Mirror & Reflection Mastery",
+          "text": "Vertical, horizontal & multi-axis symmetry grid challenges"
+        },
+        {
+          "title": "Spot-the-Asymmetry Puzzles",
+          "text": "Fun visual error-detection rounds that boost focus & accuracy"
+        },
+        {
+          "title": "Build-a-Grid Creative Scenes",
+          "text": "Kids design symmetrical patterns and geometric artwork"
+        },
+        {
+          "title": "120 Full-Color English Pages",
+          "text": "Ideal for homeschool math, enrichment & screen-free practice"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/matematika/pattern-math-book2-symmetry-reflection-grids-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/pattern-math-book2-symmetry-reflection-grids-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 34,
+      "slug": "pattern-math-book3-skip-counting-number-hops",
+      "featured": false,
+      "title": "Pattern Math 3: Skip-Counting Hops",
+      "fullTitle": "Pattern Math Book 3 of 9: Skip-Counting & Number Hops (120 Pages, Full Color)",
+      "tagline": "Make multiplication readiness effortless! Kids hop along vibrant number tracks, spot broken intervals, and master skip-counting patterns across 120 full-color pages.",
+      "category": "Math",
+      "tags": [
+        "Math"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/wolEx",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/pattern-math-book3-skip-counting-number-hops.webp",
+      "previewPages": [
+        "assets/previews/pattern-math-book3-skip-counting-number-hops/page-1.webp",
+        "assets/previews/pattern-math-book3-skip-counting-number-hops/page-2.webp",
+        "assets/previews/pattern-math-book3-skip-counting-number-hops/page-3.webp",
+        "assets/previews/pattern-math-book3-skip-counting-number-hops/page-4.webp",
+        "assets/previews/pattern-math-book3-skip-counting-number-hops/page-5.webp",
+        "assets/previews/pattern-math-book3-skip-counting-number-hops/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Visual Number Tracks & Hops",
+          "text": "Skip-counting by 2s, 3s, 4s, 5s, 10s and custom intervals"
+        },
+        {
+          "title": "Spot-the-Jump Challenges",
+          "text": "Kids catch arithmetic mistakes and fix broken number patterns"
+        },
+        {
+          "title": "Multiplication Foundations",
+          "text": "Turns abstract number rules into clear, memorable visual jumps"
+        },
+        {
+          "title": "120 Full-Color English Pages",
+          "text": "Ready to print as individual worksheets or a complete binder"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/matematika/pattern-math-book3-skip-counting-number-hops-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/pattern-math-book3-skip-counting-number-hops-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 35,
+      "slug": "pattern-math-book4-tessellations-modular-tiles",
+      "featured": false,
+      "title": "Pattern Math 4: Tessellations & Tiles",
+      "fullTitle": "Pattern Math Book 4 of 9: Tessellations & Modular Tiles (120 Pages, Color)",
+      "tagline": "Where art meets geometry! Explore gap-free tiling, interlocking polygons, and modular tile mosaics across 120 colorful pages built for curious kids and young makers.",
+      "category": "Math",
+      "tags": [
+        "Math"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/iGF5q",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/pattern-math-book4-tessellations-modular-tiles.webp",
+      "previewPages": [
+        "assets/previews/pattern-math-book4-tessellations-modular-tiles/page-1.webp",
+        "assets/previews/pattern-math-book4-tessellations-modular-tiles/page-2.webp",
+        "assets/previews/pattern-math-book4-tessellations-modular-tiles/page-3.webp",
+        "assets/previews/pattern-math-book4-tessellations-modular-tiles/page-4.webp",
+        "assets/previews/pattern-math-book4-tessellations-modular-tiles/page-5.webp",
+        "assets/previews/pattern-math-book4-tessellations-modular-tiles/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Gap-Free Polygon Tiling",
+          "text": "Discover how triangles, hexagons & modular tiles fit seamlessly"
+        },
+        {
+          "title": "Spot-the-Gap & Tile Audits",
+          "text": "Train sharp geometric observation and spatial precision"
+        },
+        {
+          "title": "Create-Your-Own Mosaics",
+          "text": "Guided grids where kids invent colorful tessellating designs"
+        },
+        {
+          "title": "120 Full-Color English Pages",
+          "text": "Screen-free STEAM enrichment for ages 6–10"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/matematika/pattern-math-book4-tessellations-modular-tiles-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/pattern-math-book4-tessellations-modular-tiles-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 36,
+      "slug": "pattern-math-book5-coordinate-grid-patterns",
+      "featured": false,
+      "title": "Pattern Math 5: Coordinate Grid Patterns",
+      "fullTitle": "Pattern Math Book 5 of 9: Coordinate Grid Patterns (120 Pages, Full Color)",
+      "tagline": "Plot points, shift matrices, and uncover hidden geometric rhythms on the coordinate plane! 120 full-color pages that make graphing & grid logic feel like an adventure.",
+      "category": "Math",
+      "tags": [
+        "Math"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/GeB1c",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/pattern-math-book5-coordinate-grid-patterns.webp",
+      "previewPages": [
+        "assets/previews/pattern-math-book5-coordinate-grid-patterns/page-1.webp",
+        "assets/previews/pattern-math-book5-coordinate-grid-patterns/page-2.webp",
+        "assets/previews/pattern-math-book5-coordinate-grid-patterns/page-3.webp",
+        "assets/previews/pattern-math-book5-coordinate-grid-patterns/page-4.webp",
+        "assets/previews/pattern-math-book5-coordinate-grid-patterns/page-5.webp",
+        "assets/previews/pattern-math-book5-coordinate-grid-patterns/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Row-Column Plotting Fluency",
+          "text": "Kids locate, map & verify coordinates with total confidence"
+        },
+        {
+          "title": "Matrix Shifts & Visual Rules",
+          "text": "Explore diagonal patterns, grid translations & spot-the-plot"
+        },
+        {
+          "title": "STEM & Coding Crossover",
+          "text": "Builds the exact coordinate skills used in math & programming"
+        },
+        {
+          "title": "120 Full-Color English Pages",
+          "text": "Crisp vector grids ready to print at home or classroom"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/matematika/pattern-math-book5-coordinate-grid-patterns-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/pattern-math-book5-coordinate-grid-patterns-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 37,
+      "slug": "pattern-math-book6-growing-stair-ratio-patterns",
+      "featured": false,
+      "title": "Pattern Math 6: Growing Stair & Ratios",
+      "fullTitle": "Pattern Math Book 6 of 9: Growing Stair & Ratio Patterns (120 Pages, Color)",
+      "tagline": "Watch patterns grow taller step by step! Kids explore scaling towers, growing staircases, and early proportional ratios in 120 visual, full-color activity pages.",
+      "category": "Math",
+      "tags": [
+        "Math"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/94OJw",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/pattern-math-book6-growing-stair-ratio-patterns.webp",
+      "previewPages": [
+        "assets/previews/pattern-math-book6-growing-stair-ratio-patterns/page-1.webp",
+        "assets/previews/pattern-math-book6-growing-stair-ratio-patterns/page-2.webp",
+        "assets/previews/pattern-math-book6-growing-stair-ratio-patterns/page-3.webp",
+        "assets/previews/pattern-math-book6-growing-stair-ratio-patterns/page-4.webp",
+        "assets/previews/pattern-math-book6-growing-stair-ratio-patterns/page-5.webp",
+        "assets/previews/pattern-math-book6-growing-stair-ratio-patterns/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Growing Sequences & Scaling",
+          "text": "Predict the next step in visual staircases & ratio towers"
+        },
+        {
+          "title": "Spot-the-Step Error Checks",
+          "text": "Strengthens number sense and proportional reasoning"
+        },
+        {
+          "title": "Pre-Algebra Confidence",
+          "text": "Turns functions and growth rules into intuitive visual blocks"
+        },
+        {
+          "title": "120 Full-Color English Pages",
+          "text": "Instant PDF download for parents, tutors & teachers"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/matematika/pattern-math-book6-growing-stair-ratio-patterns-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/pattern-math-book6-growing-stair-ratio-patterns-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 38,
+      "slug": "pattern-math-book7-number-bond-balance-patterns",
+      "featured": false,
+      "title": "Pattern Math 7: Number Bond Balance",
+      "fullTitle": "Pattern Math Book 7 of 9: Number Bond & Balance Patterns (120 Pages, Color)",
+      "tagline": "Keep the math scale in perfect harmony! 120 full-color pages of sum chains, equal-balance puzzles, and spot-the-imbalance challenges for rock-solid mental arithmetic.",
+      "category": "Math",
+      "tags": [
+        "Math"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/bKscJ",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/pattern-math-book7-number-bond-balance-patterns.webp",
+      "previewPages": [
+        "assets/previews/pattern-math-book7-number-bond-balance-patterns/page-1.webp",
+        "assets/previews/pattern-math-book7-number-bond-balance-patterns/page-2.webp",
+        "assets/previews/pattern-math-book7-number-bond-balance-patterns/page-3.webp",
+        "assets/previews/pattern-math-book7-number-bond-balance-patterns/page-4.webp",
+        "assets/previews/pattern-math-book7-number-bond-balance-patterns/page-5.webp",
+        "assets/previews/pattern-math-book7-number-bond-balance-patterns/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Number Bonds & Equal Scales",
+          "text": "Visualizes addition, subtraction & equation balance effortlessly"
+        },
+        {
+          "title": "Sum Chains & Balance Audits",
+          "text": "Kids detect imbalances and solve missing-value puzzles"
+        },
+        {
+          "title": "Mental Math Agility",
+          "text": "Builds deep fluency with number relationships and fact families"
+        },
+        {
+          "title": "120 Full-Color English Pages",
+          "text": "Clean, kid-friendly English instructions & creative grids"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/matematika/pattern-math-book7-number-bond-balance-patterns-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/pattern-math-book7-number-bond-balance-patterns-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 39,
+      "slug": "pattern-math-book8-turn-rotation-patterns",
+      "featured": false,
+      "title": "Pattern Math 8: Turn & Rotation Patterns",
+      "fullTitle": "Pattern Math Book 8 of 9: Turn & Rotation Patterns (120 Pages, Full Color)",
+      "tagline": "Quarter turn, half turn, pinwheel spin! Kids master rotational geometry, clockwise angles, and spinning visual patterns across 120 exciting full-color pages.",
+      "category": "Math",
+      "tags": [
+        "Math"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/BOLSF",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/pattern-math-book8-turn-rotation-patterns.webp",
+      "previewPages": [
+        "assets/previews/pattern-math-book8-turn-rotation-patterns/page-1.webp",
+        "assets/previews/pattern-math-book8-turn-rotation-patterns/page-2.webp",
+        "assets/previews/pattern-math-book8-turn-rotation-patterns/page-3.webp",
+        "assets/previews/pattern-math-book8-turn-rotation-patterns/page-4.webp",
+        "assets/previews/pattern-math-book8-turn-rotation-patterns/page-5.webp",
+        "assets/previews/pattern-math-book8-turn-rotation-patterns/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Rotational Geometry Skills",
+          "text": "90°, 180° & 270° clockwise/counterclockwise visual turns"
+        },
+        {
+          "title": "Pinwheel Angles & Spot-the-Spin",
+          "text": "Sharpens mental rotation — a top predictor of STEM success"
+        },
+        {
+          "title": "Design-Your-Own Spin Grids",
+          "text": "Open blueprint pages for creative geometric play"
+        },
+        {
+          "title": "120 Full-Color English Pages",
+          "text": "High-res printable PDF for ages 6–10"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/matematika/pattern-math-book8-turn-rotation-patterns-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/pattern-math-book8-turn-rotation-patterns-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 40,
+      "slug": "pattern-math-book9-multi-rule-pattern-challenges",
+      "featured": false,
+      "title": "Pattern Math 9: Multi-Rule Challenges",
+      "fullTitle": "Pattern Math Book 9 of 9: Multi-Rule Pattern Challenges (120 Pages, Color)",
+      "tagline": "The ultimate Pattern Math capstone! Kids combine sequences, symmetry, coordinates, turns, and ratios to crack hybrid multi-rule puzzles across 120 full-color pages.",
+      "category": "Math",
+      "tags": [
+        "Math"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/9W1PR",
+      "animationType": "math",
+      "accent": "sky",
+      "tint": "pastel-sky",
+      "coverImage": "assets/covers/pattern-math-book9-multi-rule-pattern-challenges.webp",
+      "previewPages": [
+        "assets/previews/pattern-math-book9-multi-rule-pattern-challenges/page-1.webp",
+        "assets/previews/pattern-math-book9-multi-rule-pattern-challenges/page-2.webp",
+        "assets/previews/pattern-math-book9-multi-rule-pattern-challenges/page-3.webp",
+        "assets/previews/pattern-math-book9-multi-rule-pattern-challenges/page-4.webp",
+        "assets/previews/pattern-math-book9-multi-rule-pattern-challenges/page-5.webp",
+        "assets/previews/pattern-math-book9-multi-rule-pattern-challenges/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Master-Level Hybrid Puzzles",
+          "text": "Combine 2+ pattern rules at once for deep critical thinking"
+        },
+        {
+          "title": "Spot-the-Conflict Challenges",
+          "text": "Advanced visual logic rounds for bright, curious learners"
+        },
+        {
+          "title": "Master Blueprint Studio",
+          "text": "Kids engineer their own multi-rule math challenges"
+        },
+        {
+          "title": "120 Full-Color English Pages",
+          "text": "Grand finale of the 9-book Pattern Math Deluxe Series"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/matematika/pattern-math-book9-multi-rule-pattern-challenges-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/pattern-math-book9-multi-rule-pattern-challenges-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 41,
+      "slug": "lunar-outpost-habitat-deluxe",
+      "featured": false,
+      "title": "Lunar Outpost & Habitat Deluxe",
+      "fullTitle": "Lunar Outpost & Habitat Deluxe Activity Book (120 Pages, Full Color)",
+      "tagline": "Build a base on the Moon! Explore pressurized domes, airlocks, and lunar drills across 120 full-color pages of coloring, visual puzzles, STEM part labels, and build-a-base scenes.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/80hed",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/lunar-outpost-habitat-deluxe.webp",
+      "previewPages": [
+        "assets/previews/lunar-outpost-habitat-deluxe/page-1.webp",
+        "assets/previews/lunar-outpost-habitat-deluxe/page-2.webp",
+        "assets/previews/lunar-outpost-habitat-deluxe/page-3.webp",
+        "assets/previews/lunar-outpost-habitat-deluxe/page-4.webp",
+        "assets/previews/lunar-outpost-habitat-deluxe/page-5.webp",
+        "assets/previews/lunar-outpost-habitat-deluxe/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Moon Base STEM Adventure",
+          "text": "Domes, airlocks, solar arrays, lunar drills & comms towers"
+        },
+        {
+          "title": "4 Engaging Activity Types",
+          "text": "Bold coloring, spot-the-difference, part labeling & scene building"
+        },
+        {
+          "title": "120 Full-Color Vector Pages",
+          "text": "Eye-friendly, clutter-free design for focused creative play"
+        },
+        {
+          "title": "100% English Printable PDF",
+          "text": "Instant download for space-loving kids ages 6–10"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/lunar-outpost-habitat-deluxe-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/lunar-outpost-habitat-deluxe-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 42,
+      "slug": "metro-depot-deluxe",
+      "featured": false,
+      "title": "Metro & Depot Deluxe Activity Book",
+      "fullTitle": "Metro & Depot Deluxe Activity Book: Subways & Bridges (120 Pages, Color)",
+      "tagline": "All aboard the city metro! 120 full-color pages packed with subways, bridges, stations, and signals — blending thick-line coloring, spot-the-difference, part labels & track scenes.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/Pi1Kp",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/metro-depot-deluxe.webp",
+      "previewPages": [
+        "assets/previews/metro-depot-deluxe/page-1.webp",
+        "assets/previews/metro-depot-deluxe/page-2.webp",
+        "assets/previews/metro-depot-deluxe/page-3.webp",
+        "assets/previews/metro-depot-deluxe/page-4.webp",
+        "assets/previews/metro-depot-deluxe/page-5.webp",
+        "assets/previews/metro-depot-deluxe/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Subway & Transit World",
+          "text": "Trains, bridges, tunnels, depots & railway signals in bold detail"
+        },
+        {
+          "title": "4 Activities in One Book",
+          "text": "Coloring, spot-the-difference, STEM labeling & build-a-line scenes"
+        },
+        {
+          "title": "120 Full-Color Maker Pages",
+          "text": "Designed for kids who love cities, vehicles & how things work"
+        },
+        {
+          "title": "Instant Printable English PDF",
+          "text": "Print favorite pages again and again at home"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/metro-depot-deluxe-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/metro-depot-deluxe-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 43,
+      "slug": "railyard-freight-deluxe",
+      "featured": false,
+      "title": "Rail Yard & Freight Deluxe Activity Book",
+      "fullTitle": "Rail Yard & Freight Deluxe Activity Book: Locomotives & Cranes (120 Pages)",
+      "tagline": "Heavy locomotives, towering cranes, and bustling freight yards! 120 full-color pages of bold-line coloring, spot-the-difference puzzles, engineering part labels & yard scenes.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/qoh3k",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/railyard-freight-deluxe.webp",
+      "previewPages": [
+        "assets/previews/railyard-freight-deluxe/page-1.webp",
+        "assets/previews/railyard-freight-deluxe/page-2.webp",
+        "assets/previews/railyard-freight-deluxe/page-3.webp",
+        "assets/previews/railyard-freight-deluxe/page-4.webp",
+        "assets/previews/railyard-freight-deluxe/page-5.webp",
+        "assets/previews/railyard-freight-deluxe/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Freight & Heavy Machines",
+          "text": "Locomotives, gantry cranes, containers, switches & rail yards"
+        },
+        {
+          "title": "4-in-1 Deluxe Format",
+          "text": "Thick-line coloring, spot-the-difference, part labels & scene builders"
+        },
+        {
+          "title": "120 Full-Color Crisp Pages",
+          "text": "High-contrast bold outlines that feel deeply satisfying to complete"
+        },
+        {
+          "title": "100% English Activity Book",
+          "text": "Great for young train enthusiasts & screen-free afternoons"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/railyard-freight-deluxe-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/railyard-freight-deluxe-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 44,
+      "slug": "skyport-hangar-deluxe",
+      "featured": false,
+      "title": "Skyport & Hangar Deluxe Activity Book",
+      "fullTitle": "Skyport & Hangar Deluxe Activity Book: Runways & Towers (120 Pages, Color)",
+      "tagline": "Cleared for takeoff! Explore runways, control towers, hangars, and cargo jets in 120 full-color pages of coloring, spot-the-difference, aviation part labels & airport scenes.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/O9kPj",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/skyport-hangar-deluxe.webp",
+      "previewPages": [
+        "assets/previews/skyport-hangar-deluxe/page-1.webp",
+        "assets/previews/skyport-hangar-deluxe/page-2.webp",
+        "assets/previews/skyport-hangar-deluxe/page-3.webp",
+        "assets/previews/skyport-hangar-deluxe/page-4.webp",
+        "assets/previews/skyport-hangar-deluxe/page-5.webp",
+        "assets/previews/skyport-hangar-deluxe/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Aviation & Airport Adventure",
+          "text": "Jets, control towers, hangars, fuel trucks & cargo loaders"
+        },
+        {
+          "title": "4 Varied Activity Modes",
+          "text": "Bold coloring, spot-the-difference, part labels & build-a-port"
+        },
+        {
+          "title": "120 Full-Color Vector Pages",
+          "text": "Clean, zero-clutter art made for young aviation fans"
+        },
+        {
+          "title": "Instant English PDF Download",
+          "text": "Print-ready pages for travel, rainy days & STEM discovery"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/skyport-hangar-deluxe-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/skyport-hangar-deluxe-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 45,
+      "slug": "space-launchpad-rover-deluxe",
+      "featured": false,
+      "title": "Space Launchpad & Rover Deluxe",
+      "fullTitle": "Space Launchpad & Rover Deluxe Activity Book (120 Pages, Full Color)",
+      "tagline": "3… 2… 1… Liftoff! Packed with 120 full-color pages of rockets, gantries, and Mars rovers — combining thick-line coloring, spot-the-difference, part labeling & build-a-base scenes!",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 120,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "4.99",
+      "payhipUrl": "https://payhip.com/b/3iCgX",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/space-launchpad-rover-deluxe.webp",
+      "previewPages": [
+        "assets/previews/space-launchpad-rover-deluxe/page-1.webp",
+        "assets/previews/space-launchpad-rover-deluxe/page-2.webp",
+        "assets/previews/space-launchpad-rover-deluxe/page-3.webp",
+        "assets/previews/space-launchpad-rover-deluxe/page-4.webp",
+        "assets/previews/space-launchpad-rover-deluxe/page-5.webp",
+        "assets/previews/space-launchpad-rover-deluxe/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "4-in-1 Deluxe Space Fun",
+          "text": "Thick-line coloring, spot-the-difference, part labels & base scenes"
+        },
+        {
+          "title": "120 Full-Color Illustrated Pages",
+          "text": "Bold, crisp artwork made for space fans & young makers"
+        },
+        {
+          "title": "Real Engineering Vocabulary",
+          "text": "Learn rocket stages, gantries, solar panels & rover gear in English"
+        },
+        {
+          "title": "Hours of Screen-Free Play",
+          "text": "Printable high-res PDF perfect for home, travel & gifts"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/space-launchpad-rover-deluxe-kdp/output/interior-120p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/space-launchpad-rover-deluxe-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 46,
+      "slug": "code-the-track",
+      "featured": false,
+      "title": "Code the Track! Unplugged Coding",
+      "fullTitle": "Code the Track! Unplugged Coding & Logic Workbook (80 Pages, Full Color)",
+      "tagline": "Lay down the commands and guide the train! An 80-page full-color screen-free coding workbook covering algorithms, loops, debugging, and playful binary puzzles for Grades K–3.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 5–9",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/1AiMC",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/code-the-track.webp",
+      "previewPages": [
+        "assets/previews/code-the-track/page-1.webp",
+        "assets/previews/code-the-track/page-2.webp",
+        "assets/previews/code-the-track/page-3.webp",
+        "assets/previews/code-the-track/page-4.webp",
+        "assets/previews/code-the-track/page-5.webp",
+        "assets/previews/code-the-track/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "80 Full-Color Coding Pages",
+          "text": "Algorithms, arrow sequences, loops, debugging & binary puzzles"
+        },
+        {
+          "title": "Designed for Grades K–3",
+          "text": "Clear visual icons and friendly English cues for ages 5–9"
+        },
+        {
+          "title": "100% Unplugged STEM Learning",
+          "text": "Builds computational thinking without tablets or screens"
+        },
+        {
+          "title": "Instant Printable PDF",
+          "text": "Ideal for home enrichment, STEM clubs & elementary classrooms"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/code-the-track-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/code-the-track-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 47,
+      "slug": "crack-the-code",
+      "featured": false,
+      "title": "Crack the Code! Ciphers & Logic Gates",
+      "fullTitle": "Crack the Code! Ciphers, Flowcharts & Logic Gates Workbook (80 Pages)",
+      "tagline": "Secret ciphers, logic gates, and thrilling code-breaking missions! 80 full-color pages of unplugged computer science and STEM puzzles tailored for curious kids in Grades 2–5.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 7–11",
+      "ageBucket": "8-12",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/LGkVe",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/crack-the-code.webp",
+      "previewPages": [
+        "assets/previews/crack-the-code/page-1.webp",
+        "assets/previews/crack-the-code/page-2.webp",
+        "assets/previews/crack-the-code/page-3.webp",
+        "assets/previews/crack-the-code/page-4.webp",
+        "assets/previews/crack-the-code/page-5.webp",
+        "assets/previews/crack-the-code/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Secret Ciphers & Decoding",
+          "text": "Caesar shifts, symbol codes & hidden message challenges"
+        },
+        {
+          "title": "Flowcharts & Logic Gates",
+          "text": "Kid-friendly AND/OR/NOT puzzles and decision pathways"
+        },
+        {
+          "title": "80 Full-Color STEM Pages",
+          "text": "Crisp layouts that challenge and delight young problem-solvers"
+        },
+        {
+          "title": "100% English Screen-Free PDF",
+          "text": "Great for independent thinkers, homeschool & gifted learners"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/crack-the-code-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/crack-the-code-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 48,
+      "slug": "fold-fly-and-test",
+      "featured": false,
+      "title": "Fold, Fly & Test! Paper Airplane Lab",
+      "fullTitle": "Fold, Fly & Test! Paper Airplane & Origami Engineering Lab (80 Pages)",
+      "tagline": "Fold it, launch it, measure it, improve it! An 80-page full-color paper airplane and origami STEM lab with step-by-step folds, flight test logs, and aerodynamic challenges.",
+      "category": "Travel & Games",
+      "tags": [
+        "Travel & Games"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/zho38",
+      "animationType": "travel",
+      "accent": "sun",
+      "tint": "pastel-butter",
+      "coverImage": "assets/covers/fold-fly-and-test.webp",
+      "previewPages": [
+        "assets/previews/fold-fly-and-test/page-1.webp",
+        "assets/previews/fold-fly-and-test/page-2.webp",
+        "assets/previews/fold-fly-and-test/page-3.webp",
+        "assets/previews/fold-fly-and-test/page-4.webp",
+        "assets/previews/fold-fly-and-test/page-5.webp",
+        "assets/previews/fold-fly-and-test/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Step-by-Step Airplane Folds",
+          "text": "Clear visual diagrams for gliders, darts & stunt flyers"
+        },
+        {
+          "title": "Real Flight Test Logs",
+          "text": "Kids record distance, hang time & wing tweaks like real engineers"
+        },
+        {
+          "title": "80 Full-Color STEM Pages",
+          "text": "Combines hands-on paper crafting with scientific experimentation"
+        },
+        {
+          "title": "Screen-Free Active Play",
+          "text": "Gets kids off screens, moving, measuring & laughing together"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/fold-fly-and-test-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/fold-fly-and-test-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 49,
+      "slug": "grid-and-graph-lab",
+      "featured": false,
+      "title": "Grid & Graph Lab! Data & Coordinates",
+      "fullTitle": "Grid & Graph Lab! Coding, Coordinates & Data Logic Workbook (80 Pages)",
+      "tagline": "Level up young thinkers with 80 full-color pages of coordinate plots, data tables, graph paths, and state machines — a screen-free STEM lab for Grades 3–6!",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 8–12",
+      "ageBucket": "8-12",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/wls7z",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/grid-and-graph-lab.webp",
+      "previewPages": [
+        "assets/previews/grid-and-graph-lab/page-1.webp",
+        "assets/previews/grid-and-graph-lab/page-2.webp",
+        "assets/previews/grid-and-graph-lab/page-3.webp",
+        "assets/previews/grid-and-graph-lab/page-4.webp",
+        "assets/previews/grid-and-graph-lab/page-5.webp",
+        "assets/previews/grid-and-graph-lab/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Coordinates, Plots & Tables",
+          "text": "Real analytical math & data literacy made visual and fun"
+        },
+        {
+          "title": "State Machines & Graph Logic",
+          "text": "Introduces real computer science ideas in accessible steps"
+        },
+        {
+          "title": "80 Full-Color Activity Pages",
+          "text": "Clean, structured pages that reward focus and curiosity"
+        },
+        {
+          "title": "Built for Ages 8–12",
+          "text": "Engaging English STEM workbook ready to print anytime"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/grid-and-graph-lab-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/grid-and-graph-lab-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 50,
+      "slug": "roll-race-build",
+      "featured": false,
+      "title": "Roll, Race & Build! Printable Games",
+      "fullTitle": "Roll, Race & Build! Printable Board Games & STEM Races (80 Pages, Color)",
+      "tagline": "Grab a die and play! 80 full-color pages of printable tabletop board games, dice tracks, rocket races, and bridge-building logic challenges for family game night.",
+      "category": "Travel & Games",
+      "tags": [
+        "Travel & Games"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/lyIfJ",
+      "animationType": "travel",
+      "accent": "sun",
+      "tint": "pastel-butter",
+      "coverImage": "assets/covers/roll-race-build.webp",
+      "previewPages": [
+        "assets/previews/roll-race-build/page-1.webp",
+        "assets/previews/roll-race-build/page-2.webp",
+        "assets/previews/roll-race-build/page-3.webp",
+        "assets/previews/roll-race-build/page-4.webp",
+        "assets/previews/roll-race-build/page-5.webp",
+        "assets/previews/roll-race-build/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Ready-to-Play Printable Games",
+          "text": "Dice tracks, rocket races, bridge builders & logic boards"
+        },
+        {
+          "title": "Math & Strategy in Disguise",
+          "text": "Practices counting, probability, planning & sportsmanship"
+        },
+        {
+          "title": "80 Full-Color Game Pages",
+          "text": "Just print, grab coins/buttons & a die, and start playing!"
+        },
+        {
+          "title": "Family & Classroom Favorite",
+          "text": "Hours of replayable English tabletop fun for ages 6–10"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/roll-race-build-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/roll-race-build-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 51,
+      "slug": "spot-scan-and-solve",
+      "featured": false,
+      "title": "Spot, Scan & Solve! Large-Print Logic",
+      "fullTitle": "Spot, Scan & Solve! Large-Print Visual Logic & Grid Puzzles (80 Pages)",
+      "tagline": "Big, bold, crystal-clear visual puzzles the whole family can enjoy together! 80 full-color large-print pages of scanning games, grid logic, and screen-free memory workouts.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic",
+        "Travel & Games"
+      ],
+      "ageRange": "Ages 8+ & Family",
+      "ageBucket": "8-12",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/w287p",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/spot-scan-and-solve.webp",
+      "previewPages": [
+        "assets/previews/spot-scan-and-solve/page-1.webp",
+        "assets/previews/spot-scan-and-solve/page-2.webp",
+        "assets/previews/spot-scan-and-solve/page-3.webp",
+        "assets/previews/spot-scan-and-solve/page-4.webp",
+        "assets/previews/spot-scan-and-solve/page-5.webp",
+        "assets/previews/spot-scan-and-solve/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Large-Print Eye-Friendly Layout",
+          "text": "Zero tiny clutter — comfortable for kids & grandparents alike"
+        },
+        {
+          "title": "Visual Scanning & Grid Logic",
+          "text": "Sharpens observation, attention to detail & working memory"
+        },
+        {
+          "title": "80 Full-Color Crisp Pages",
+          "text": "Great for intergenerational family puzzle time & travel"
+        },
+        {
+          "title": "Instant English Printable PDF",
+          "text": "Print individual challenge sheets or the whole 80-page book"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/spot-scan-and-solve-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/spot-scan-and-solve-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 52,
+      "slug": "think-outside-the-grid",
+      "featured": false,
+      "title": "Think Outside the Grid! Visual Logic",
+      "fullTitle": "Think Outside the Grid! Visual Logic, Mazes & Pattern Puzzles (80 Pages)",
+      "tagline": "Stretch young minds with 80 full-color pages of clever mazes, visual logic riddles, and pattern puzzles crafted to build deep focus, patience, and problem-solving confidence.",
+      "category": "Coding & Logic",
+      "tags": [
+        "Coding & Logic"
+      ],
+      "ageRange": "Ages 6–9",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/0Yz4t",
+      "animationType": "coding",
+      "accent": "lavender",
+      "tint": "pastel-lavender",
+      "coverImage": "assets/covers/think-outside-the-grid.webp",
+      "previewPages": [
+        "assets/previews/think-outside-the-grid/page-1.webp",
+        "assets/previews/think-outside-the-grid/page-2.webp",
+        "assets/previews/think-outside-the-grid/page-3.webp",
+        "assets/previews/think-outside-the-grid/page-4.webp",
+        "assets/previews/think-outside-the-grid/page-5.webp",
+        "assets/previews/think-outside-the-grid/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Diverse Brain Boosters",
+          "text": "Visual mazes, spatial grid puzzles, pattern logic & challenges"
+        },
+        {
+          "title": "80 Vibrant Full-Color Pages",
+          "text": "Eye-friendly art designed for calm, focused concentration"
+        },
+        {
+          "title": "Grades 1–3 Confidence Builder",
+          "text": "Gradual progression keeps kids motivated without frustration"
+        },
+        {
+          "title": "100% English Printable PDF",
+          "text": "Perfect for quiet time, travel packs & classroom centers"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/think-outside-the-grid-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/think-outside-the-grid-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 53,
+      "slug": "big-line-launchpads",
+      "featured": false,
+      "title": "Big-Line Launchpads Coloring Book",
+      "fullTitle": "Big-Line Launchpads: Rockets & Skyways Bold Coloring Book (80 Pages)",
+      "tagline": "Blast off into stress-free coloring! 80 pages of rockets, launchpads, ramps, and skyways drawn with extra-thick bold lines and big shapes — zero tiny clutter!",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 4–9",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/CVo0M",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/big-line-launchpads.webp",
+      "previewPages": [
+        "assets/previews/big-line-launchpads/page-1.webp",
+        "assets/previews/big-line-launchpads/page-2.webp",
+        "assets/previews/big-line-launchpads/page-3.webp",
+        "assets/previews/big-line-launchpads/page-4.webp",
+        "assets/previews/big-line-launchpads/page-5.webp",
+        "assets/previews/big-line-launchpads/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Extra-Thick Bold Lines",
+          "text": "Effortless coloring for crayons, markers & colored pencils"
+        },
+        {
+          "title": "Exciting Space & Skyway Art",
+          "text": "Rockets, launch towers, ramps, rovers & starports"
+        },
+        {
+          "title": "80 Kid-Friendly Pages",
+          "text": "Spacious scenes with big shapes that give kids instant artistic pride"
+        },
+        {
+          "title": "Instant Printable English PDF",
+          "text": "Print favorite rocket pages over and over at home"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/big-line-launchpads-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/big-line-launchpads-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 54,
+      "slug": "block-by-block",
+      "featured": false,
+      "title": "Block by Block: Mystery Pixel Art",
+      "fullTitle": "Block by Block: Mystery Pixel Grid Drawing Book for Kids (80 Pages)",
+      "tagline": "Follow the grid code and watch hidden animals and cool gear appear square by square! 80 pages of mystery pixel-art puzzles that blend coding logic with creative coloring.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/I1F0i",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/block-by-block.webp",
+      "previewPages": [
+        "assets/previews/block-by-block/page-1.webp",
+        "assets/previews/block-by-block/page-2.webp",
+        "assets/previews/block-by-block/page-3.webp",
+        "assets/previews/block-by-block/page-4.webp",
+        "assets/previews/block-by-block/page-5.webp",
+        "assets/previews/block-by-block/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Mystery Pixel Art Reveals",
+          "text": "Code, color & uncover surprise animals, rockets & cool gear"
+        },
+        {
+          "title": "Builds Focus & Grid Skills",
+          "text": "Practices coordinate reading, counting & fine-motor precision"
+        },
+        {
+          "title": "80 Screen-Free Activity Pages",
+          "text": "Minecraft-style pixel fun completely away from screens!"
+        },
+        {
+          "title": "100% English Printable PDF",
+          "text": "Great for travel, quiet time & classroom early finishers"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/block-by-block-kdp/output/interior-80p.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/block-by-block-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 55,
+      "slug": "bold-line-stations",
+      "featured": false,
+      "title": "Bold-Line Stations Coloring Book",
+      "fullTitle": "Bold-Line Stations: Trains, Tracks & Signals Coloring Book (80 Pages)",
+      "tagline": "Choo-choo! 80 pages of trains, railway stations, tracks, and signals with super-bold outlines and generous open shapes — made for joyful, frustration-free coloring.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 4–9",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/g3JHL",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/bold-line-stations.webp",
+      "previewPages": [
+        "assets/previews/bold-line-stations/page-1.webp",
+        "assets/previews/bold-line-stations/page-2.webp",
+        "assets/previews/bold-line-stations/page-3.webp",
+        "assets/previews/bold-line-stations/page-4.webp",
+        "assets/previews/bold-line-stations/page-5.webp",
+        "assets/previews/bold-line-stations/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Bold & Easy Thick Outlines",
+          "text": "Clean, crisp shapes ideal for little hands & young makers"
+        },
+        {
+          "title": "Train Lovers' Dream Theme",
+          "text": "Locomotives, bridges, depots, crossings & station clocks"
+        },
+        {
+          "title": "80 Spacious Printable Pages",
+          "text": "Zero tiny clutter so every finished page looks vibrant"
+        },
+        {
+          "title": "100% English Digital PDF",
+          "text": "Ready to download & print right away"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/bold-line-stations-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/bold-line-stations-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 56,
+      "slug": "code-and-color",
+      "featured": false,
+      "title": "Code & Color! Pattern Activity Book",
+      "fullTitle": "Code & Color! Geometric Pattern & Number-Code Activity Book (80 Pages)",
+      "tagline": "Crack the number-and-pattern key to bring bold geometric art to life! 80 pages of color-by-code shapes, hatching patterns, and mindful screen-free focus.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/7Bd30",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/code-and-color.webp",
+      "previewPages": [
+        "assets/previews/code-and-color/page-1.webp",
+        "assets/previews/code-and-color/page-2.webp",
+        "assets/previews/code-and-color/page-3.webp",
+        "assets/previews/code-and-color/page-4.webp",
+        "assets/previews/code-and-color/page-5.webp",
+        "assets/previews/code-and-color/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Color-by-Code & Hatching",
+          "text": "Follow number keys and line patterns to complete crisp artwork"
+        },
+        {
+          "title": "Math + Art Fusion",
+          "text": "Reinforces shape recognition, visual attention & following multi-step keys"
+        },
+        {
+          "title": "80 Engaging Printable Pages",
+          "text": "Clean vector designs for kids ages 6–10"
+        },
+        {
+          "title": "100% English Digital PDF",
+          "text": "Instant download for home, homeschool & art centers"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/code-and-color-kdp/output/interior-80p.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/code-and-color-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 57,
+      "slug": "half-and-whole",
+      "featured": false,
+      "title": "Half & Whole: Mirror Symmetry Drawing",
+      "fullTitle": "Half & Whole: Mirror & Grid Symmetry Drawing Book for Kids (80 Pages)",
+      "tagline": "One half is drawn — can you complete the other half? 80 pages of adorable animals and grid-symmetry drawing challenges that build artistic confidence and spatial skills!",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 6–9",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/bIe2B",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/half-and-whole.webp",
+      "previewPages": [
+        "assets/previews/half-and-whole/page-1.webp",
+        "assets/previews/half-and-whole/page-2.webp",
+        "assets/previews/half-and-whole/page-3.webp",
+        "assets/previews/half-and-whole/page-4.webp",
+        "assets/previews/half-and-whole/page-5.webp",
+        "assets/previews/half-and-whole/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Guided Grid Symmetry Drawing",
+          "text": "Kids copy mirror halves square-by-square with ease"
+        },
+        {
+          "title": "Cute Animals & Fun Objects",
+          "text": "Friendly illustrations that keep kids excited to finish each page"
+        },
+        {
+          "title": "Boosts Spatial & Math Skills",
+          "text": "Strengthens visual proportion, observation & pencil control"
+        },
+        {
+          "title": "80 English Printable Pages",
+          "text": "Crisp black-and-white grid art for Grades 1–3"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/half-and-whole-kdp/output/interior-80p.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/half-and-whole-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 58,
+      "slug": "panel-pop",
+      "featured": false,
+      "title": "Panel Pop! Finish-the-Comic Book",
+      "fullTitle": "Panel Pop! Finish-the-Comic & Doodle Book for Kids (80 Pages)",
+      "tagline": "Unleash your child's inner comic book creator! 80 action-packed pages with pre-drawn story starters, speech bubbles, and POW/ZAP sound effects ready for kids to finish.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 7–11",
+      "ageBucket": "8-12",
+      "pages": 80,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/YW2qN",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/panel-pop.webp",
+      "previewPages": [
+        "assets/previews/panel-pop/page-1.webp",
+        "assets/previews/panel-pop/page-2.webp",
+        "assets/previews/panel-pop/page-3.webp",
+        "assets/previews/panel-pop/page-4.webp",
+        "assets/previews/panel-pop/page-5.webp",
+        "assets/previews/panel-pop/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Finish-the-Comic Prompts",
+          "text": "Creative story starters eliminate blank-page fear immediately"
+        },
+        {
+          "title": "Speech Bubbles & Action SFX",
+          "text": "Encourages English storytelling, humor & expressive drawing"
+        },
+        {
+          "title": "80 Imaginative Pages",
+          "text": "Perfect for reluctant writers and doodle-loving kids ages 7–11"
+        },
+        {
+          "title": "Instant Printable English PDF",
+          "text": "Print individual comic strips or staple into mini comic zines!"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/panel-pop-kdp/output/interior-80p.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/panel-pop-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 59,
+      "slug": "road-trip-log-reset",
+      "featured": false,
+      "title": "Road Trip Log & Reset! Travel Journal",
+      "fullTitle": "Road Trip Log & Reset! Kids & Family Travel Activity Journal (80 Pages)",
+      "tagline": "Make every car ride, flight, and family vacation screen-free and unforgettable! 80 full-color pages of route trackers, map logs, trip games, and memory prompts in English.",
+      "category": "Travel & Games",
+      "tags": [
+        "Travel & Games"
+      ],
+      "ageRange": "Ages 6–12 & Family",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/YXOk1",
+      "animationType": "travel",
+      "accent": "sun",
+      "tint": "pastel-butter",
+      "coverImage": "assets/covers/road-trip-log-reset.webp",
+      "previewPages": [
+        "assets/previews/road-trip-log-reset/page-1.webp",
+        "assets/previews/road-trip-log-reset/page-2.webp",
+        "assets/previews/road-trip-log-reset/page-3.webp",
+        "assets/previews/road-trip-log-reset/page-4.webp",
+        "assets/previews/road-trip-log-reset/page-5.webp",
+        "assets/previews/road-trip-log-reset/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Interactive Travel Journal",
+          "text": "Stop logs, route maps, license-plate games & memory pages"
+        },
+        {
+          "title": "Engages Kids on the Move",
+          "text": "Turns 'Are we there yet?' into creative observation & writing"
+        },
+        {
+          "title": "80 Full-Color Crisp Pages",
+          "text": "Easy-to-print activity binder for road trips & holidays"
+        },
+        {
+          "title": "100% English Family Edition",
+          "text": "Reusable printable PDF for every adventure all year long"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/road-trip-log-reset-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/road-trip-log-reset-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 60,
+      "slug": "snip-stick-build",
+      "featured": false,
+      "title": "Snip, Stick & Build! Scissor Skills",
+      "fullTitle": "Snip, Stick & Build! Full-Color Scissor Skills Book (80 Pages)",
+      "tagline": "Cut, glue, and assemble trucks, rockets, and bustling cities in vivid full color! 80 pages of hands-on scissor-skills fun built for Pre-K through Grade 1.",
+      "category": "Scissor Skills",
+      "tags": [
+        "Scissor Skills"
+      ],
+      "ageRange": "Ages 4–7",
+      "ageBucket": "5-8",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/n13m5",
+      "animationType": "scissor",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/snip-stick-build.webp",
+      "previewPages": [
+        "assets/previews/snip-stick-build/page-1.webp",
+        "assets/previews/snip-stick-build/page-2.webp",
+        "assets/previews/snip-stick-build/page-3.webp",
+        "assets/previews/snip-stick-build/page-4.webp",
+        "assets/previews/snip-stick-build/page-5.webp",
+        "assets/previews/snip-stick-build/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "80 Full-Color Cut-and-Paste Pages",
+          "text": "Build dump trucks, rockets, houses & vibrant city scenes"
+        },
+        {
+          "title": "Safe Preschool-Ready Guides",
+          "text": "Clear dashed lines build scissor control & hand strength"
+        },
+        {
+          "title": "Creative Fine-Motor Play",
+          "text": "Keeps ages 4–7 happily crafting without screens"
+        },
+        {
+          "title": "Instant English Printable PDF",
+          "text": "Print extra copies anytime for siblings or classrooms"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/snip-stick-build-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/snip-stick-build-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 61,
+      "slug": "spot-it-twice",
+      "featured": false,
+      "title": "Spot It Twice! Visual Clue Puzzles",
+      "fullTitle": "Spot It Twice! Spot-the-Difference & Visual Clue Book (80 Pages)",
+      "tagline": "Look closely — can you find every hidden difference? 80 pages of clever side-by-side spot-the-difference puzzles, mini detective missions, and a complete Answer Key!",
+      "category": "Travel & Games",
+      "tags": [
+        "Travel & Games"
+      ],
+      "ageRange": "Ages 6–10",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/p1HRU",
+      "animationType": "travel",
+      "accent": "sun",
+      "tint": "pastel-butter",
+      "coverImage": "assets/covers/spot-it-twice.webp",
+      "previewPages": [
+        "assets/previews/spot-it-twice/page-1.webp",
+        "assets/previews/spot-it-twice/page-2.webp",
+        "assets/previews/spot-it-twice/page-3.webp",
+        "assets/previews/spot-it-twice/page-4.webp",
+        "assets/previews/spot-it-twice/page-5.webp",
+        "assets/previews/spot-it-twice/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Side-by-Side Visual Puzzles",
+          "text": "Crisp illustrated scenes packed with clever hidden differences"
+        },
+        {
+          "title": "Mini Missions & Answer Key",
+          "text": "Extra observation goals plus full solutions in the back"
+        },
+        {
+          "title": "Builds Sharp Attention Skills",
+          "text": "Boosts concentration, visual memory & patience off-screen"
+        },
+        {
+          "title": "80 English Printable Pages",
+          "text": "Awesome for road trips, waiting rooms & rainy afternoons"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/spot-it-twice-kdp/output/interior-80p.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/spot-it-twice-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 62,
+      "slug": "super-thick-corners-cozy-nooks",
+      "featured": false,
+      "title": "Cozy Nooks & Lamps Coloring Book",
+      "fullTitle": "Super-Thick Corners: Cozy Nooks & Reading Lamps Coloring Book (80 Pages)",
+      "tagline": "Step into warm, peaceful little corners! 80 cozy bold-line coloring pages filled with reading nooks, glowing lamps, bookshelves, and comfy chairs for calm creative downtime.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 5–12",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/oIk7w",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/super-thick-corners-cozy-nooks.webp",
+      "previewPages": [
+        "assets/previews/super-thick-corners-cozy-nooks/page-1.webp",
+        "assets/previews/super-thick-corners-cozy-nooks/page-2.webp",
+        "assets/previews/super-thick-corners-cozy-nooks/page-3.webp",
+        "assets/previews/super-thick-corners-cozy-nooks/page-4.webp",
+        "assets/previews/super-thick-corners-cozy-nooks/page-5.webp",
+        "assets/previews/super-thick-corners-cozy-nooks/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Trendy Bold & Easy Style",
+          "text": "Super-thick outlines and charming cozy room corners"
+        },
+        {
+          "title": "Calm, Screen-Free Relaxation",
+          "text": "Perfect for winding down after school or quiet weekends"
+        },
+        {
+          "title": "80 Clutter-Free Pages",
+          "text": "Generous coloring zones that work wonderfully with markers & pencils"
+        },
+        {
+          "title": "Instant English Printable PDF",
+          "text": "High-resolution pages ready to print anytime"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/super-thick-corners-cozy-nooks-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/super-thick-corners-cozy-nooks-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 63,
+      "slug": "thick-line-gardens",
+      "featured": false,
+      "title": "Thick-Line Gardens Coloring Book",
+      "fullTitle": "Thick-Line Gardens: Planters, Trellises & Sheds Coloring Book (80 Pages)",
+      "tagline": "Color your own sunny backyard oasis! 80 charming bold-line pages of garden sheds, flower planters, trellises, and watering cans with thick, stress-free outlines.",
+      "category": "Coloring & Drawing",
+      "tags": [
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 5–12",
+      "ageBucket": "6-10",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/uAE2l",
+      "animationType": "coloring",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/thick-line-gardens.webp",
+      "previewPages": [
+        "assets/previews/thick-line-gardens/page-1.webp",
+        "assets/previews/thick-line-gardens/page-2.webp",
+        "assets/previews/thick-line-gardens/page-3.webp",
+        "assets/previews/thick-line-gardens/page-4.webp",
+        "assets/previews/thick-line-gardens/page-5.webp",
+        "assets/previews/thick-line-gardens/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Charming Garden Scenes",
+          "text": "Planters, greenhouses, trellises, garden paths & cozy sheds"
+        },
+        {
+          "title": "Extra-Thick Clean Lines",
+          "text": "Easy to stay inside the lines — fun for kids & cozy makers"
+        },
+        {
+          "title": "80 Spacious Coloring Pages",
+          "text": "Crisp vector art designed for vibrant marker or crayon fills"
+        },
+        {
+          "title": "Instant English PDF Download",
+          "text": "Print your favorite garden pages whenever inspiration strikes"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/thick-line-gardens-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/thick-line-gardens-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 64,
+      "slug": "two-words-one-world",
+      "featured": false,
+      "title": "Two Words, One World! Bilingual Book",
+      "fullTitle": "Two Words, One World! Bilingual English–Spanish Kids Workbook (80 Pages)",
+      "tagline": "Learn everyday English words — plus bonus Spanish vocabulary side by side! 80 full-color illustrated pages of objects, numbers, shapes, tracing, and sight-word practice.",
+      "category": "Readiness",
+      "tags": [
+        "Readiness"
+      ],
+      "ageRange": "Ages 5–8",
+      "ageBucket": "5-8",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/lBVS9",
+      "animationType": "readiness",
+      "accent": "tangerine",
+      "tint": "pastel-butter",
+      "coverImage": "assets/covers/two-words-one-world.webp",
+      "previewPages": [
+        "assets/previews/two-words-one-world/page-1.webp",
+        "assets/previews/two-words-one-world/page-2.webp",
+        "assets/previews/two-words-one-world/page-3.webp",
+        "assets/previews/two-words-one-world/page-4.webp",
+        "assets/previews/two-words-one-world/page-5.webp",
+        "assets/previews/two-words-one-world/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Full-Color Illustrated Vocabulary",
+          "text": "Everyday objects, numbers & shapes in English & Spanish"
+        },
+        {
+          "title": "Tracing & Sight-Word Practice",
+          "text": "Builds reading, spelling & handwriting skills together"
+        },
+        {
+          "title": "80 Vibrant Learning Pages",
+          "text": "Designed for Kindergarten through Grade 2 (Ages 5–8)"
+        },
+        {
+          "title": "Instant Printable PDF",
+          "text": "Wonderful for bilingual families, English learners & classrooms"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/two-words-one-world-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/two-words-one-world-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 65,
+      "slug": "whats-missing-cut-and-match",
+      "featured": false,
+      "title": "What's Missing? Cut & Match!",
+      "fullTitle": "What's Missing? Cut & Match! Scissor Skills & Logic Book (80 Pages, Color)",
+      "tagline": "Spot the missing piece, snip it out, and glue it right where it belongs! 80 full-color pages combining scissor skills with visual logic across workshop, city, and space scenes.",
+      "category": "Scissor Skills",
+      "tags": [
+        "Scissor Skills"
+      ],
+      "ageRange": "Ages 4–7",
+      "ageBucket": "5-8",
+      "pages": 80,
+      "colorMode": "Full Color",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/T7Fxs",
+      "animationType": "scissor",
+      "accent": "coral",
+      "tint": "pastel-coral",
+      "coverImage": "assets/covers/whats-missing-cut-and-match.webp",
+      "previewPages": [
+        "assets/previews/whats-missing-cut-and-match/page-1.webp",
+        "assets/previews/whats-missing-cut-and-match/page-2.webp",
+        "assets/previews/whats-missing-cut-and-match/page-3.webp",
+        "assets/previews/whats-missing-cut-and-match/page-4.webp",
+        "assets/previews/whats-missing-cut-and-match/page-5.webp",
+        "assets/previews/whats-missing-cut-and-match/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Logic + Scissor Skills Combo",
+          "text": "Kids analyze each scene, find what's missing & cut-and-match"
+        },
+        {
+          "title": "Workshop, City & Space Themes",
+          "text": "Exciting full-color scenes that captivate ages 4–7"
+        },
+        {
+          "title": "80 High-Res Printable Pages",
+          "text": "Develops fine-motor coordination and visual problem-solving"
+        },
+        {
+          "title": "100% English Activity PDF",
+          "text": "Ready for instant download and home/preschool printing"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/whats-missing-cut-and-match-kdp/output/interior-80p-color.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/whats-missing-cut-and-match-kdp/raw-front.jpg"
+      }
+    },
+    {
+      "id": 66,
+      "slug": "zoom-and-trace",
+      "featured": false,
+      "title": "Zoom & Trace! Monster Truck Tracing",
+      "fullTitle": "Zoom & Trace! Monster Truck & Construction Line Tracing Book (80 Pages)",
+      "tagline": "Vroom, zoom, and trace! 80 fun-filled pages of monster trucks, diggers, and construction vehicles guiding tiny hands along straight, curvy, and zigzag pre-writing paths.",
+      "category": "Readiness",
+      "tags": [
+        "Readiness",
+        "Coloring & Drawing"
+      ],
+      "ageRange": "Ages 3–5",
+      "ageBucket": "3-6",
+      "pages": 80,
+      "colorMode": "Print-Friendly B&W",
+      "language": "100% US English",
+      "priceUsd": "3.49",
+      "payhipUrl": "https://payhip.com/b/J678f",
+      "animationType": "readiness",
+      "accent": "tangerine",
+      "tint": "pastel-butter",
+      "coverImage": "assets/covers/zoom-and-trace.webp",
+      "previewPages": [
+        "assets/previews/zoom-and-trace/page-1.webp",
+        "assets/previews/zoom-and-trace/page-2.webp",
+        "assets/previews/zoom-and-trace/page-3.webp",
+        "assets/previews/zoom-and-trace/page-4.webp",
+        "assets/previews/zoom-and-trace/page-5.webp",
+        "assets/previews/zoom-and-trace/page-6.webp"
+      ],
+      "benefits": [
+        {
+          "title": "Monster Trucks & Diggers Theme",
+          "text": "Keeps vehicle-loving toddlers & preschoolers eager to trace"
+        },
+        {
+          "title": "Pre-Writing Pencil Control",
+          "text": "Progressive paths, shapes, mini mazes & tracing lines"
+        },
+        {
+          "title": "80 Crisp Printable Pages",
+          "text": "Pure vector line art built cleanly for ages 3–5"
+        },
+        {
+          "title": "100% English Printable PDF",
+          "text": "Includes completion certificate for proud little learners"
+        }
+      ],
+      "buildSources": {
+        "sourcePdf": "/Users/mac/lemo-opuscar/ebook/belum rapih/zoom-and-trace-kdp/output/interior-80p.pdf",
+        "previewPdf": null,
+        "sourceCover": "/Users/mac/.gemini/antigravity/brain/2c3912fe-46ce-4840-bfe6-6a45ce72665e/scratch/book_assets/zoom-and-trace-kdp/raw-front.jpg"
+      }
+    }
+  ]
+}
